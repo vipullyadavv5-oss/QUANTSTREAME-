@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @layer base {
+      html, body { margin: 0; padding: 0; }
+      body { overscroll-behavior: none; }
+    }
+    ::-webkit-scrollbar { display: none; }
+  </style>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-highest": "#dee1f7",
+            "primary": "#00657a",
+            "primary-container": "#007f9a",
+            "primary-dark": "#004e5f",
+            "surface": "#faf8ff",
+            "surface-container-low": "#f2f3ff",
+            "surface-container-lowest": "#ffffff",
+            "secondary": "#585e6f",
+            "outline": "#6e797d",
+            "outline-variant": "#bdc8cd",
+            "on-surface": "#161b2a",
+            "on-surface-variant": "#3d484d",
+            "background": "#faf8ff",
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          spacing: {
+            "unit-2xs": "0.125rem",
+            "unit-xs": "0.25rem",
+            "unit-sm": "0.5rem",
+            "unit-md": "0.75rem",
+            "unit-base": "1rem",
+            "unit-lg": "1.25rem",
+            "unit-xl": "1.5rem",
+            "unit-2xl": "2rem",
+            "grid-gutter": "0.75rem",
+            "grid-margin": "1.5rem"
+          },
+          fontFamily: {
+            "body-sm": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "headline-sm": ["Inter", "sans-serif"],
+            "headline-md": ["Inter", "sans-serif"],
+            "headline-lg": ["Inter", "sans-serif"],
+            "display-xl": ["Inter", "sans-serif"],
+            "label-caps": ["Inter", "sans-serif"],
+            "mono-data-sm": ["JetBrains Mono", "monospace"],
+            "mono-data-md": ["JetBrains Mono", "monospace"],
+            "mono-data-lg": ["JetBrains Mono", "monospace"]
+          },
+          fontSize: {
+            "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-md": ["13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "400" }],
+            "body-lg": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "headline-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" }],
+            "display-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" }],
+            "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }],
+            "mono-data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "mono-data-md": ["13px", { "lineHeight": "18px", "letterSpacing": "-0.015em", "fontWeight": "500" }],
+            "mono-data-lg": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.02em", "fontWeight": "500" }]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#faf8ff] font-body-md text-body-md text-slate-900 antialiased selection:bg-cyan-100 selection:text-cyan-900">
+<!-- ========================================================================= -->
+<!-- NAVBAR                                                                    -->
+<!-- ========================================================================= -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+<div class="h-16 w-full max-w-[1400px] mx-auto px-grid-margin flex items-center justify-between gap-unit-base">
+<div class="flex items-center gap-unit-xl shrink-0">
+<a class="flex items-center gap-unit-xs" href="#">
+<img alt="QuantStream Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W1-9uK7xOAVqWjkEH1ebCldlEYwloZDGWMvnM2P6YPCQGx0_2SxvwtfZt_Y10hhT3GFa8FjdCyHgkoVqvULA5JRARzvUFK2GH85yYraZJllcClMo48n8NkJQOrO8qkV_qU4zR2tnxVsoPdt22NuLcPtVX7tKZg_J_cAcAcCiBeLejxhK0Q4q20N42sXZUnYLvmmjxRyZwBN-6x_Y_uAoSe1VxA30QXkauBnEKx6XV-_8UtOi_ow4sWZ98"/>
+</a>
+</div>
+<nav class="hidden lg:flex items-center gap-unit-xl h-full">
+<a class="text-primary font-semibold py-unit-base border-b-2 border-primary" href="#">Markets</a>
+<a class="text-slate-500 hover:text-slate-900 font-body-md py-unit-base transition-colors" href="#">Analytics</a>
+<a class="text-slate-500 hover:text-slate-900 font-body-md py-unit-base transition-colors" href="#">How It Works</a>
+<a class="text-slate-500 hover:text-slate-900 font-body-md py-unit-base transition-colors" href="#">Features</a>
+<a class="text-slate-500 hover:text-slate-900 font-body-md py-unit-base transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-unit-md shrink-0">
+<a class="text-slate-600 hover:text-slate-900 font-headline-sm px-unit-xs transition-colors" href="#">Login</a>
+<a class="inline-flex items-center justify-center px-unit-base py-unit-xs bg-primary text-white font-headline-sm rounded hover:bg-primary-container transition-colors shadow-sm" href="#">Get Started</a>
+</div>
+</div>
+</header>
+<!-- ========================================================================= -->
+<!-- MAIN CONTENT CONTAINER                                                    -->
+<!-- ========================================================================= -->
+<main class="w-full pt-16 min-h-screen">
+<!-- ======================================================================= -->
+<!-- 1. HERO SECTION (VERY CLEAR & CLEAN)                                    -->
+<!-- ======================================================================= -->
+<section class="w-full max-w-[1400px] mx-auto px-grid-margin pt-unit-2xl pb-unit-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-2xl items-center">
+<!-- Left Column: Clear, Spacious Headline & Actions -->
+<div class="lg:col-span-5 flex flex-col gap-unit-md">
+<div class="flex flex-col gap-unit-sm">
+<h1 class="font-display-xl text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-[1.15]">
+              From Data<br/>to Decision.
+            </h1>
+<p class="font-body-lg text-lg text-slate-600">
+              Real-time market data, simplified into actionable insights.
+            </p>
+</div>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-unit-sm pt-unit-xs">
+<a class="inline-flex items-center justify-center gap-unit-xs px-unit-lg py-unit-sm bg-primary text-white font-headline-sm rounded shadow-sm hover:bg-primary-dark transition-all" href="#">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-unit-xs px-unit-lg py-unit-sm bg-white border border-slate-200 text-slate-700 font-headline-sm rounded shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all" href="#">
+<span>Explore Dashboard</span>
+</a>
+</div>
+</div>
+<!-- Right Column: Hero Dashboard Preview (Clean Workstation) -->
+<div class="lg:col-span-7 rounded-xl bg-white border border-slate-200 text-slate-900 p-unit-base shadow-sm flex flex-col gap-unit-base">
+<!-- Workstation Header -->
+<div class="flex items-center justify-between border-b border-slate-100 pb-unit-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-slate-200"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-slate-200"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-slate-200"></span>
+</div>
+<div class="inline-flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-amber-50 border border-amber-200 text-amber-700 font-mono-data-sm text-[11px] font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+<span>MARKET STATUS • CONNECTING</span>
+</div>
+</div>
+<!-- Hero Dashboard Cards Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-unit-md">
+<!-- Index & Chart Card -->
+<div class="p-unit-base bg-slate-50/70 border border-slate-200 rounded flex flex-col justify-between gap-unit-base">
+<div>
+<div class="flex items-center justify-between mb-unit-xs">
+<span class="font-headline-sm font-semibold text-slate-900">NIFTY 50</span>
+<span class="font-mono-data-sm px-unit-xs py-unit-2xs bg-white border border-slate-200 rounded text-slate-500">INDEX</span>
+</div>
+<div class="flex items-baseline gap-unit-xs">
+<span class="font-mono-data-lg text-2xl font-bold text-slate-400">—</span>
+<span class="font-mono-data-sm text-slate-400 text-xs">Awaiting Data</span>
+</div>
+</div>
+<!-- Clean Empty Baseline Chart Visual -->
+<div class="w-full h-24 bg-white border border-slate-200 rounded flex items-center justify-center p-unit-xs">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 300 80">
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="300" y1="20" y2="20"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="300" y1="40" y2="40"></line>
+<line stroke="#f1f5f9" stroke-width="1" x1="0" x2="300" y1="60" y2="60"></line>
+<path d="M0,40 Q75,35 150,40 T300,40" stroke="#cbd5e1" stroke-dasharray="4 4" stroke-width="1.5"></path>
+</svg>
+</div>
+<div class="flex items-center justify-between font-mono-data-sm text-xs text-slate-500 pt-unit-2xs border-t border-slate-200/60">
+<span>Market Trend</span>
+<span class="text-slate-400 font-medium">Awaiting Data</span>
+</div>
+</div>
+<!-- Conviction Score Centerpiece Card -->
+<div class="p-unit-base bg-slate-50/70 border border-slate-200 rounded flex flex-col items-center justify-center text-center gap-unit-sm">
+<span class="font-label-caps uppercase text-slate-500 tracking-wider">CONVICTION SCORE</span>
+<!-- Subtle Arc Indicator -->
+<div class="relative my-unit-xs flex flex-col items-center justify-center">
+<svg class="w-32 h-20 overflow-visible" viewbox="0 0 160 90">
+<path d="M 20 80 A 60 60 0 0 1 140 80" fill="none" stroke="#e2e8f0" stroke-linecap="round" stroke-width="8"></path>
+<path d="M 20 80 A 60 60 0 0 1 140 80" fill="none" stroke="#94a3b8" stroke-dasharray="4 4" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+<div class="absolute bottom-0 flex flex-col items-center">
+<span class="font-mono-data-lg text-3xl font-bold text-slate-400 tracking-tight leading-none">— / 100</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1.5 px-unit-sm py-unit-2xs bg-white border border-slate-200 rounded font-mono-data-sm text-xs text-slate-500">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+<span>Awaiting Data</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======================================================================= -->
+<!-- 2. LIVE MARKET TICKER                                                   -->
+<!-- ======================================================================= -->
+<section class="w-full bg-white border-y border-slate-200 py-unit-sm overflow-hidden select-none">
+<div class="max-w-[1400px] mx-auto px-grid-margin flex items-center justify-between gap-unit-lg overflow-x-auto text-mono-data-sm font-mono-data-sm">
+<div class="inline-flex items-center gap-unit-xs px-unit-xs py-unit-2xs rounded bg-amber-50 border border-amber-200 text-amber-700 font-semibold shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+<span>MARKET DATA • CONNECTING</span>
+</div>
+<div class="flex items-center gap-unit-xl whitespace-nowrap text-slate-600">
+<div><span class="font-semibold text-slate-800">NIFTY 50</span> <span class="text-slate-400">—</span></div>
+<span class="text-slate-300">•</span>
+<div><span class="font-semibold text-slate-800">SENSEX</span> <span class="text-slate-400">—</span></div>
+<span class="text-slate-300">•</span>
+<div><span class="font-semibold text-slate-800">BANK NIFTY</span> <span class="text-slate-400">—</span></div>
+<span class="text-slate-300">•</span>
+<div><span class="font-semibold text-slate-800">RELIANCE</span> <span class="text-slate-400">—</span></div>
+<span class="text-slate-300">•</span>
+<div><span class="font-semibold text-slate-800">TCS</span> <span class="text-slate-400">—</span></div>
+<span class="text-slate-300">•</span>
+<div><span class="font-semibold text-slate-800">INFY</span> <span class="text-slate-400">—</span></div>
+</div>
+</div>
+</section>
+<!-- ======================================================================= -->
+<!-- 3. FROM DATA TO DECISION (5-STAGE SECTION)                              -->
+<!-- ======================================================================= -->
+<section class="w-full max-w-[1400px] mx-auto px-grid-margin py-unit-2xl">
+<div class="mb-unit-xl text-center md:text-left">
+<h2 class="font-display-xl text-display-xl font-bold text-slate-900">
+          From Data to Decision
+        </h2>
+<p class="font-body-lg text-body-lg text-slate-600 mt-1">
+          Five stages. One unified view.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-unit-md">
+<!-- 01 CAPTURE -->
+<div class="p-unit-base bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data-sm font-bold text-primary px-unit-xs py-unit-2xs bg-sky-50 border border-sky-100 rounded">01 CAPTURE</span>
+<span class="material-symbols-outlined text-primary text-[20px]">sensors</span>
+</div>
+<p class="font-body-md text-slate-700 font-medium pt-unit-xs">Receive market data.</p>
+</div>
+<!-- 02 STREAM -->
+<div class="p-unit-base bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data-sm font-bold text-primary px-unit-xs py-unit-2xs bg-sky-50 border border-sky-100 rounded">02 STREAM</span>
+<span class="material-symbols-outlined text-primary text-[20px]">route</span>
+</div>
+<p class="font-body-md text-slate-700 font-medium pt-unit-xs">Process it in real time.</p>
+</div>
+<!-- 03 ANALYZE -->
+<div class="p-unit-base bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data-sm font-bold text-primary px-unit-xs py-unit-2xs bg-sky-50 border border-sky-100 rounded">03 ANALYZE</span>
+<span class="material-symbols-outlined text-primary text-[20px]">analytics</span>
+</div>
+<p class="font-body-md text-slate-700 font-medium pt-unit-xs">Calculate key indicators.</p>
+</div>
+<!-- 04 INTERPRET -->
+<div class="p-unit-base bg-white border border-primary/30 rounded shadow-sm ring-1 ring-primary/10 flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data-sm font-bold text-primary px-unit-xs py-unit-2xs bg-sky-50 border border-sky-100 rounded">04 INTERPRET</span>
+<span class="material-symbols-outlined text-primary text-[20px]">psychology</span>
+</div>
+<p class="font-body-md text-slate-700 font-medium pt-unit-xs">Generate a Conviction Score.</p>
+</div>
+<!-- 05 VISUALIZE -->
+<div class="p-unit-base bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-data-sm font-bold text-primary px-unit-xs py-unit-2xs bg-sky-50 border border-sky-100 rounded">05 VISUALIZE</span>
+<span class="material-symbols-outlined text-primary text-[20px]">terminal</span>
+</div>
+<p class="font-body-md text-slate-700 font-medium pt-unit-xs">Turn signals into insights.</p>
+</div>
+</div>
+</section>
+<!-- ======================================================================= -->
+<!-- 4. SEE THE MARKET DIFFERENTLY (PRODUCT PREVIEW)                          -->
+<!-- ======================================================================= -->
+<section class="w-full max-w-[1400px] mx-auto px-grid-margin py-unit-2xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-unit-lg gap-unit-base">
+<div>
+<h2 class="font-display-xl text-display-xl font-bold text-slate-900">
+            See the Market Differently.
+          </h2>
+<p class="font-body-lg text-body-lg text-slate-600 mt-1">
+            One view for the signals that matter.
+          </p>
+</div>
+<!-- Clean Segmented Tabs -->
+<div class="inline-flex p-1 bg-slate-100 border border-slate-200 rounded self-start md:self-auto font-body-sm">
+<button class="px-unit-base py-unit-xs rounded bg-white text-slate-900 font-semibold shadow-sm" type="button">Indices</button>
+<button class="px-unit-base py-unit-xs rounded text-slate-600 hover:text-slate-900" type="button">Equities</button>
+<button class="px-unit-base py-unit-xs rounded text-slate-600 hover:text-slate-900" type="button">Derivatives</button>
+</div>
+</div>
+<!-- Visual Product Workstation Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-md items-start">
+<!-- Main Data Area (8 cols) -->
+<div class="lg:col-span-8 flex flex-col gap-unit-md">
+<!-- Order Book Depth Standby Bar -->
+<div class="bg-white border border-slate-200 rounded p-unit-base shadow-sm">
+<div class="flex items-center justify-between mb-unit-xs font-mono-data-sm">
+<span class="font-headline-sm text-slate-900 font-semibold">Order Book Depth</span>
+<span class="text-slate-500">STANDBY</span>
+</div>
+<div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex border border-slate-200">
+<div class="h-full bg-slate-300" style="width: 50%"></div>
+<div class="h-full bg-slate-200" style="width: 50%"></div>
+</div>
+</div>
+<!-- Market Table (Simplified Empty States) -->
+<div class="bg-white border border-slate-200 rounded shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left font-mono-data-sm">
+<thead class="bg-slate-50 border-b border-slate-200 text-slate-500 uppercase text-[10px]">
+<tr>
+<th class="py-unit-xs px-unit-base">Instrument</th>
+<th class="py-unit-xs px-unit-sm text-right">LTP (₹)</th>
+<th class="py-unit-xs px-unit-sm text-right">Change</th>
+<th class="py-unit-xs px-unit-base text-right">Conviction</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 text-slate-800">
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="py-unit-xs px-unit-base font-semibold">RELIANCE</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-base text-right"><span class="px-unit-xs py-unit-2xs rounded bg-slate-100 text-slate-600 border border-slate-200">Awaiting Data</span></td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="py-unit-xs px-unit-base font-semibold">BHARAT ELEC</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-base text-right"><span class="px-unit-xs py-unit-2xs rounded bg-slate-100 text-slate-600 border border-slate-200">Awaiting Data</span></td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="py-unit-xs px-unit-base font-semibold">TATA MOTORS</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-base text-right"><span class="px-unit-xs py-unit-2xs rounded bg-slate-100 text-slate-600 border border-slate-200">Awaiting Data</span></td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="py-unit-xs px-unit-base font-semibold">HDFC BANK</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-base text-right"><span class="px-unit-xs py-unit-2xs rounded bg-slate-100 text-slate-600 border border-slate-200">Awaiting Data</span></td>
+</tr>
+<tr class="hover:bg-slate-50 transition-colors">
+<td class="py-unit-xs px-unit-base font-semibold">INFY</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-sm text-right text-slate-400">—</td>
+<td class="py-unit-xs px-unit-base text-right"><span class="px-unit-xs py-unit-2xs rounded bg-slate-100 text-slate-600 border border-slate-200">Awaiting Data</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Alert / Stream Card (4 cols) -->
+<div class="lg:col-span-4 bg-white border border-slate-200 rounded p-unit-lg shadow-sm flex flex-col items-center justify-center text-center gap-unit-sm min-h-[220px]">
+<div class="w-10 h-10 rounded-full bg-sky-50 border border-sky-100 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">radar</span>
+</div>
+<span class="font-headline-sm font-semibold text-slate-900">Awaiting Market Data</span>
+<span class="font-mono-data-sm text-xs px-unit-sm py-unit-2xs rounded bg-slate-100 border border-slate-200 text-slate-500">
+            No alerts yet
+          </span>
+</div>
+</div>
+</section>
+<!-- ======================================================================= -->
+<!-- 5. FEATURES SECTION (ONLY 4 CARDS, MINIMAL COPY)                        -->
+<!-- ======================================================================= -->
+<section class="w-full max-w-[1400px] mx-auto px-grid-margin py-unit-2xl">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-unit-md">
+<!-- Feature 1 -->
+<div class="p-unit-lg bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="w-10 h-10 rounded bg-sky-50 border border-sky-100 flex items-center justify-center text-primary mb-unit-xs">
+<span class="material-symbols-outlined text-[22px]">speed</span>
+</div>
+<h3 class="font-headline-sm font-semibold text-slate-900">Real-Time Data</h3>
+<p class="font-body-md text-slate-600">Live market updates.</p>
+</div>
+<!-- Feature 2 -->
+<div class="p-unit-lg bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="w-10 h-10 rounded bg-sky-50 border border-sky-100 flex items-center justify-center text-primary mb-unit-xs">
+<span class="material-symbols-outlined text-[22px]">ssid_chart</span>
+</div>
+<h3 class="font-headline-sm font-semibold text-slate-900">Technical Analysis</h3>
+<p class="font-body-md text-slate-600">Track key market signals.</p>
+</div>
+<!-- Feature 3 -->
+<div class="p-unit-lg bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="w-10 h-10 rounded bg-sky-50 border border-sky-100 flex items-center justify-center text-primary mb-unit-xs">
+<span class="material-symbols-outlined text-[22px]">model_training</span>
+</div>
+<h3 class="font-headline-sm font-semibold text-slate-900">Conviction Score</h3>
+<p class="font-body-md text-slate-600">Turn signals into one score.</p>
+</div>
+<!-- Feature 4 -->
+<div class="p-unit-lg bg-white border border-slate-200 rounded shadow-sm flex flex-col gap-unit-sm">
+<div class="w-10 h-10 rounded bg-sky-50 border border-sky-100 flex items-center justify-center text-primary mb-unit-xs">
+<span class="material-symbols-outlined text-[22px]">notifications_active</span>
+</div>
+<h3 class="font-headline-sm font-semibold text-slate-900">Smart Alerts</h3>
+<p class="font-body-md text-slate-600">See important changes instantly.</p>
+</div>
+</div>
+</section>
+<!-- ======================================================================= -->
+<!-- 6. HIGH-IMPACT CALL-TO-ACTION SECTION                                   -->
+<!-- ======================================================================= -->
+<section class="w-full max-w-[1400px] mx-auto px-grid-margin py-unit-2xl mb-unit-xl">
+<div class="rounded-xl bg-white border border-slate-200 p-unit-xl md:p-unit-2xl shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-unit-xl">
+<div class="flex flex-col gap-unit-xs max-w-xl">
+<h2 class="font-display-xl text-3xl font-bold text-slate-900 tracking-tight">
+            Turn Market Data Into Better Decisions.
+          </h2>
+<p class="font-body-lg text-slate-600">
+            Everything you need to understand the market, in one view.
+          </p>
+</div>
+<div class="shrink-0 w-full md:w-auto">
+<a class="w-full md:w-auto inline-flex items-center justify-center gap-unit-xs px-unit-xl py-unit-base bg-primary text-white font-headline-md rounded shadow-sm hover:bg-primary-dark transition-all" href="#">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- ========================================================================= -->
+<!-- MINIMAL FOOTER                                                            -->
+<!-- ========================================================================= -->
+<footer class="w-full bg-white border-t border-slate-200">
+<div class="w-full max-w-[1400px] mx-auto px-grid-margin py-unit-xl">
+<div class="flex flex-col md:flex-row items-center justify-between gap-unit-base pb-unit-base border-b border-slate-100">
+<!-- Logo -->
+<a class="flex items-center" href="#">
+<img alt="QuantStream Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W1-9uK7xOAVqWjkEH1ebCldlEYwloZDGWMvnM2P6YPCQGx0_2SxvwtfZt_Y10hhT3GFa8FjdCyHgkoVqvULA5JRARzvUFK2GH85yYraZJllcClMo48n8NkJQOrO8qkV_qU4zR2tnxVsoPdt22NuLcPtVX7tKZg_J_cAcAcCiBeLejxhK0Q4q20N42sXZUnYLvmmjxRyZwBN-6x_Y_uAoSe1VxA30QXkauBnEKx6XV-_8UtOi_ow4sWZ98"/>
+</a>
+<!-- Simple Nav Links -->
+<div class="flex flex-wrap items-center justify-center gap-unit-lg text-slate-600 font-body-sm">
+<a class="hover:text-slate-900 transition-colors" href="#">Markets</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Analytics</a>
+<a class="hover:text-slate-900 transition-colors" href="#">How It Works</a>
+<a class="hover:text-slate-900 transition-colors" href="#">About</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Contact</a>
+</div>
+</div>
+<!-- Copyright & Privacy/Terms -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-unit-xs pt-unit-base text-slate-500 font-mono-data-sm text-xs">
+<div>© 2024 QuantStream. All rights reserved.</div>
+<div class="flex items-center gap-unit-sm">
+<a class="hover:text-slate-700 transition-colors" href="#">Privacy Policy</a>
+<span>|</span>
+<a class="hover:text-slate-700 transition-colors" href="#">Terms</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#b3ebff","surface-dim":"#d5d9ee","tertiary-fixed":"#6ffbbe","tertiary":"#006947","on-tertiary":"#ffffff","tertiary-container":"#00855b","surface-variant":"#dee1f7","on-surface-variant":"#3d484d","on-error-container":"#93000a","surface-container-lowest":"#ffffff","on-secondary":"#ffffff","secondary-container":"#dde2f7","inverse-on-surface":"#eef0ff","on-primary-container":"#fafdff","surface-container-low":"#f2f3ff","outline":"#6e797d","on-background":"#161b2a","on-tertiary-container":"#f5fff6","tertiary-fixed-dim":"#4edea3","primary-fixed-dim":"#65d4f5","on-error":"#ffffff","on-primary":"#ffffff","primary-container":"#007f9a","surface-container-highest":"#dee1f7","inverse-primary":"#65d4f5","surface":"#faf8ff","on-primary-fixed":"#001f27","on-secondary-fixed-variant":"#414657","outline-variant":"#bdc8cd","surface-container":"#eaedff","surface-tint":"#00677d","secondary":"#585e6f","on-surface":"#161b2a","secondary-fixed-dim":"#c0c6da","error":"#ba1a1a","on-secondary-fixed":"#151b2a","on-tertiary-fixed":"#002113","surface-bright":"#faf8ff","surface-container-high":"#e3e7fd","on-tertiary-fixed-variant":"#005236","secondary-fixed":"#dde2f7","error-container":"#ffdad6","background":"#faf8ff","primary":"#00657a","on-primary-fixed-variant":"#004e5f","inverse-surface":"#2b3040"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"unit-lg":"1.25rem","unit-xs":"0.25rem","grid-margin":"1.5rem","unit-sm":"0.5rem","unit-2xl":"2rem","unit-xl":"1.5rem","unit-md":"0.75rem","unit-2xs":"0.125rem","grid-gutter":"0.75rem","unit-base":"1rem"},fontFamily:{"body-md":["Inter"],"mono-data-sm":["JetBrains Mono"],"body-sm":["Inter"],"label-caps":["Inter"],"mono-data-lg":["JetBrains Mono"],"headline-sm":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"display-xl":["Inter"],"mono-data-md":["JetBrains Mono"],"headline-lg":["Inter"]},fontSize:{"body-md":["13px",{lineHeight:"18px",letterSpacing:"-0.005em",fontWeight:"400"}],"mono-data-sm":["11px",{lineHeight:"14px",letterSpacing:"0em",fontWeight:"400"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0em",fontWeight:"400"}],"label-caps":["11px",{lineHeight:"14px",letterSpacing:"0.06em",fontWeight:"600"}],"mono-data-lg":["16px",{lineHeight:"22px",letterSpacing:"-0.02em",fontWeight:"500"}],"headline-sm":["15px",{lineHeight:"20px",letterSpacing:"-0.015em",fontWeight:"600"}],"headline-md":["18px",{lineHeight:"24px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["15px",{lineHeight:"22px",letterSpacing:"-0.01em",fontWeight:"400"}],"display-xl":["32px",{lineHeight:"40px",letterSpacing:"-0.03em",fontWeight:"600"}],"mono-data-md":["13px",{lineHeight:"18px",letterSpacing:"-0.015em",fontWeight:"500"}],"headline-lg":["24px",{lineHeight:"32px",letterSpacing:"-0.025em",fontWeight:"600"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-56 bg-surface-container-low shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between py-unit-base"><div class="flex flex-col gap-unit-md"><div class="px-unit-base flex items-center gap-unit-sm h-8"><span class="material-symbols-outlined text-primary text-[20px]">query_stats</span><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface uppercase">QuantStream</span></div><div class="px-unit-base"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider text-[10px]">Platform Core</span></div><nav class="flex flex-col gap-unit-2xs px-unit-sm" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded"><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[18px]">grid_view</span>Dashboard</a><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="markets" href="#"><span class="material-symbols-outlined text-[18px]">candlestick_chart</span>Markets</a><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="analysis" href="#"><span class="material-symbols-outlined text-[18px]">analytics</span>Analysis</a><a aria-current="page" class="flex items-center gap-unit-sm px-unit-md py-unit-xs transition-colors bg-primary-container text-on-primary-container font-headline-sm rounded" data-path="watchlist" href="#"><span class="material-symbols-outlined text-[18px]">bookmarks</span>Watchlist</a><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="alerts" href="#"><span class="material-symbols-outlined text-[18px]">notifications_active</span>Alerts</a></nav></div><div class="flex flex-col gap-unit-sm pt-unit-base"><div class="px-unit-base"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider text-[10px]">System &amp; Account</span></div><nav class="flex flex-col gap-unit-2xs px-unit-sm" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm rounded"><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="settings" href="#"><span class="material-symbols-outlined text-[18px]">tune</span>Settings</a><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-md text-body-md" data-path="profile" href="#"><span class="material-symbols-outlined text-[18px]">badge</span>Profile</a><a class="flex items-center gap-unit-sm px-unit-md py-unit-xs rounded text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors font-body-md text-body-md" data-path="logout" href="#"><span class="material-symbols-outlined text-[18px]">logout</span>Logout</a></nav></div></aside><div class="pl-56 flex flex-col min-h-screen"><header class="fixed top-0 left-56 right-0 h-14 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-unit-xl"><div class="flex items-center gap-unit-lg"><img alt="Brand logo. - Primary color: #0099b8 - Font: inter - Mode: light - Roundness: rounded-sm" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W1-9uK7xOAVqWjkEH1ebCldlEYwloZDGWMvnM2P6YPCQGx0_2SxvwtfZt_Y10hhT3GFa8FjdCyHgkoVqvULA5JRARzvUFK2GH85yYraZJllcClMo48n8NkJQOrO8qkV_qU4zR2tnxVsoPdt22NuLcPtVX7tKZg_J_cAcAcCiBeLejxhK0Q4q20N42sXZUnYLvmmjxRyZwBN-6x_Y_uAoSe1VxA30QXkauBnEKx6XV-_8UtOi_ow4sWZ98"/><div class="flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-surface-container"><span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-mono-data-sm text-mono-data-sm text-on-surface font-medium uppercase tracking-wider">DATA PIPELINE IN PROGRESS</span></div></div><div class="flex items-center gap-unit-md"><button class="flex items-center justify-center p-unit-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><button class="flex items-center justify-center p-unit-xs rounded hover:bg-surface-container text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">sync</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-unit-xs"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 w-full px-unit-xl py-unit-lg"><div class="flex flex-col w-full">
+<div class="flex flex-col gap-unit-xl pb-unit-2xl">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-unit-md">
+<div class="flex flex-col gap-unit-2xs">
+<div class="flex items-center gap-unit-sm">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">My Watchlist</h1>
+<div class="flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded-full bg-primary-fixed/40">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-mono-data-sm text-mono-data-sm text-primary font-semibold uppercase tracking-wider">DATA PIPELINE IN PROGRESS</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-secondary">Track the assets that matter to you with continuous institutional telemetry.</p>
+</div>
+<div class="flex items-center gap-unit-sm">
+<button class="flex items-center gap-unit-xs px-unit-lg py-unit-sm rounded-lg bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-headline-sm transition-all shadow-sm active:scale-[0.99]" id="quick-add-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Add Stock</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-unit-md">
+<div class="flex flex-col justify-between p-unit-base rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">TRACKED</span>
+<span class="material-symbols-outlined text-[18px] text-primary">visibility</span>
+</div>
+<div class="my-unit-sm">
+<span class="font-mono-data-lg text-display-xl font-semibold text-on-surface leading-none" id="summary-count">5</span>
+</div>
+<div class="flex items-center gap-unit-2xs text-secondary">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="font-body-sm text-body-sm">Active Instruments</span>
+</div>
+</div>
+<div class="flex flex-col justify-between p-unit-base rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">GAINERS</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">trending_up</span>
+</div>
+<div class="my-unit-sm">
+<span class="font-mono-data-lg text-display-xl font-semibold text-secondary leading-none">—</span>
+</div>
+<div class="flex items-center gap-unit-2xs text-secondary">
+<span class="material-symbols-outlined text-[14px]">hourglass_empty</span>
+<span class="font-body-sm text-body-sm">Awaiting Data</span>
+</div>
+</div>
+<div class="flex flex-col justify-between p-unit-base rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between text-secondary">
+<span class="font-label-caps text-label-caps uppercase tracking-wider">LOSERS</span>
+<span class="material-symbols-outlined text-[18px] text-error">trending_down</span>
+</div>
+<div class="my-unit-sm">
+<span class="font-mono-data-lg text-display-xl font-semibold text-secondary leading-none">—</span>
+</div>
+<div class="flex items-center gap-unit-2xs text-secondary">
+<span class="material-symbols-outlined text-[14px]">hourglass_empty</span>
+<span class="font-body-sm text-body-sm">Awaiting Data</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-xl items-start">
+<section class="lg:col-span-8 flex flex-col gap-unit-md">
+<div class="rounded-lg bg-surface-container-lowest shadow-sm overflow-hidden flex flex-col">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between px-unit-lg py-unit-base bg-surface-container-lowest gap-unit-sm">
+<div class="flex items-center gap-unit-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Tracked Assets</h2>
+<span class="px-unit-sm py-unit-2xs rounded-full bg-surface-container-high font-mono-data-sm text-mono-data-sm text-secondary font-medium" id="badge-total-assets">5 assets</span>
+</div>
+<div class="flex items-center gap-unit-sm">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-unit-sm text-[16px] text-secondary">search</span>
+<input class="h-8 pl-8 pr-unit-sm rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:bg-surface-container-lowest focus:outline-none transition-all w-48 focus:w-60" id="watchlist-search" placeholder="Filter watchlist..." type="text"/>
+</div>
+<button class="px-unit-sm py-unit-2xs rounded bg-surface-container hover:bg-surface-variant font-mono-data-sm text-mono-data-sm text-secondary transition-colors" id="toggle-view-state" title="Toggle preview empty mode" type="button">
+                Preview Empty
+              </button>
+</div>
+</div>
+<div class="overflow-x-auto" id="table-container">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-secondary font-label-caps text-label-caps uppercase tracking-wider">
+<th class="py-unit-sm px-unit-lg font-semibold w-64">Stock</th>
+<th class="py-unit-sm px-unit-md font-semibold text-right">Price</th>
+<th class="py-unit-sm px-unit-md font-semibold text-right">Change</th>
+<th class="py-unit-sm px-unit-md font-semibold text-right">Conviction</th>
+<th class="py-unit-sm px-unit-md font-semibold text-center">Trend</th>
+<th class="py-unit-sm px-unit-lg font-semibold text-right">Action</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface" id="watchlist-tbody">
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-symbol="RELIANCE">
+<td class="py-unit-md px-unit-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">RELIANCE</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Reliance Industries Ltd • Energy</span>
+</div>
+</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">— / 100</td>
+<td class="py-unit-md px-unit-md text-center">
+<span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Awaiting Data
+                    </span>
+</td>
+<td class="py-unit-md px-unit-lg text-right">
+<div class="flex items-center justify-end gap-unit-xs">
+<button class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<button class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="RELIANCE" title="Remove from watchlist" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-symbol="TCS">
+<td class="py-unit-md px-unit-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">TCS</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Tata Consultancy Services • Technology</span>
+</div>
+</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">— / 100</td>
+<td class="py-unit-md px-unit-md text-center">
+<span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Awaiting Data
+                    </span>
+</td>
+<td class="py-unit-md px-unit-lg text-right">
+<div class="flex items-center justify-end gap-unit-xs">
+<button class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<button class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="TCS" title="Remove from watchlist" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-symbol="INFY">
+<td class="py-unit-md px-unit-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">INFY</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Infosys Ltd • Technology</span>
+</div>
+</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">— / 100</td>
+<td class="py-unit-md px-unit-md text-center">
+<span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Awaiting Data
+                    </span>
+</td>
+<td class="py-unit-md px-unit-lg text-right">
+<div class="flex items-center justify-end gap-unit-xs">
+<button class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<button class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="INFY" title="Remove from watchlist" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-symbol="HDFCBANK">
+<td class="py-unit-md px-unit-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">HDFCBANK</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">HDFC Bank Ltd • Banking</span>
+</div>
+</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">— / 100</td>
+<td class="py-unit-md px-unit-md text-center">
+<span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Awaiting Data
+                    </span>
+</td>
+<td class="py-unit-md px-unit-lg text-right">
+<div class="flex items-center justify-end gap-unit-xs">
+<button class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<button class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="HDFCBANK" title="Remove from watchlist" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/60 transition-colors" data-symbol="ICICIBANK">
+<td class="py-unit-md px-unit-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">ICICIBANK</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">ICICI Bank Ltd • Banking</span>
+</div>
+</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">—</td>
+<td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">— / 100</td>
+<td class="py-unit-md px-unit-md text-center">
+<span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Awaiting Data
+                    </span>
+</td>
+<td class="py-unit-md px-unit-lg text-right">
+<div class="flex items-center justify-end gap-unit-xs">
+<button class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<button class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="ICICIBANK" title="Remove from watchlist" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hidden flex-col items-center justify-center p-unit-2xl text-center bg-surface-container-lowest" id="empty-state-view">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary mb-unit-md">
+<span class="material-symbols-outlined text-[24px]">bookmarks</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-unit-xs">Your watchlist is empty.</h3>
+<p class="font-body-md text-body-md text-secondary max-w-sm mb-unit-lg">Add stocks or indices to track them here and monitor real-time algorithmic signals.</p>
+<button class="flex items-center gap-unit-xs px-unit-lg py-unit-sm rounded bg-surface-container-highest hover:bg-surface-variant text-on-surface font-headline-sm text-headline-sm transition-colors" id="empty-state-add-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>+ Add Stock</span>
+</button>
+</div>
+</div>
+</section>
+<aside class="lg:col-span-4 flex flex-col gap-unit-md">
+<div class="p-unit-lg rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-unit-md">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Quick Add to Watchlist</h2>
+<span class="material-symbols-outlined text-[18px] text-secondary">playlist_add</span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-unit-sm text-[16px] text-secondary">search</span>
+<input class="w-full h-9 pl-8 pr-unit-sm rounded bg-surface-container-low font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:bg-surface-container-lowest focus:outline-none transition-all" id="quick-search-input" placeholder="Search stocks or indices..." type="text"/>
+</div>
+<div class="flex flex-col gap-unit-xs">
+<span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider text-[10px]">Popular Instruments</span>
+<div class="flex flex-col gap-unit-2xs mt-unit-2xs" id="popular-assets-list">
+<div class="flex items-center justify-between p-unit-sm rounded bg-surface-container-low/50 hover:bg-surface-container-low transition-colors" data-name="Benchmark Index" data-sector="Index" data-symbol="NIFTY 50">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface">NIFTY 50</span>
+<span class="font-body-sm text-body-sm text-secondary">Index</span>
+</div>
+<button class="add-preset-btn flex items-center gap-1 px-unit-sm py-1 rounded bg-surface-container-highest hover:bg-primary-fixed hover:text-on-primary-fixed font-mono-data-sm text-mono-data-sm text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+                  Add
+                </button>
+</div>
+<div class="flex items-center justify-between p-unit-sm rounded bg-surface-container-low/50 hover:bg-surface-container-low transition-colors" data-name="BSE Benchmark Index" data-sector="Index" data-symbol="SENSEX">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface">SENSEX</span>
+<span class="font-body-sm text-body-sm text-secondary">Index</span>
+</div>
+<button class="add-preset-btn flex items-center gap-1 px-unit-sm py-1 rounded bg-surface-container-highest hover:bg-primary-fixed hover:text-on-primary-fixed font-mono-data-sm text-mono-data-sm text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+                  Add
+                </button>
+</div>
+<div class="flex items-center justify-between p-unit-sm rounded bg-surface-container-low/50 hover:bg-surface-container-low transition-colors" data-name="Bharti Airtel Ltd" data-sector="Telecom" data-symbol="BHARTIARTL">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface">BHARTIARTL</span>
+<span class="font-body-sm text-body-sm text-secondary">Telecom</span>
+</div>
+<button class="add-preset-btn flex items-center gap-1 px-unit-sm py-1 rounded bg-surface-container-highest hover:bg-primary-fixed hover:text-on-primary-fixed font-mono-data-sm text-mono-data-sm text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+                  Add
+                </button>
+</div>
+<div class="flex items-center justify-between p-unit-sm rounded bg-surface-container-low/50 hover:bg-surface-container-low transition-colors" data-name="ITC Ltd" data-sector="Consumer Goods" data-symbol="ITC">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface">ITC</span>
+<span class="font-body-sm text-body-sm text-secondary">Consumer Goods</span>
+</div>
+<button class="add-preset-btn flex items-center gap-1 px-unit-sm py-1 rounded bg-surface-container-highest hover:bg-primary-fixed hover:text-on-primary-fixed font-mono-data-sm text-mono-data-sm text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+                  Add
+                </button>
+</div>
+<div class="flex items-center justify-between p-unit-sm rounded bg-surface-container-low/50 hover:bg-surface-container-low transition-colors" data-name="State Bank of India" data-sector="Public Sector Bank" data-symbol="SBIN">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-md text-on-surface">SBIN</span>
+<span class="font-body-sm text-body-sm text-secondary">Public Sector Bank</span>
+</div>
+<button class="add-preset-btn flex items-center gap-1 px-unit-sm py-1 rounded bg-surface-container-highest hover:bg-primary-fixed hover:text-on-primary-fixed font-mono-data-sm text-mono-data-sm text-on-surface transition-all" type="button">
+<span class="material-symbols-outlined text-[14px]">add</span>
+                  Add
+                </button>
+</div>
+</div>
+</div>
+</div>
+<div class="p-unit-lg rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-unit-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-unit-xs">
+<span class="material-symbols-outlined text-[20px] text-primary">auto_graph</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Watchlist Insights</h2>
+</div>
+<span class="px-unit-sm py-unit-2xs rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary uppercase font-medium">Awaiting Signal Stream</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Conviction signals will appear here once market data is connected. QuantStream automatically synthesizes multi-factor models for all tracked stocks.
+          </p>
+<div class="p-unit-md rounded bg-surface-container-low flex items-start gap-unit-sm">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">schema</span>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps uppercase text-secondary">Multi-Factor Engine</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Momentum, volatility arbitrage, and liquidity depth scoring queued.</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<div class="p-unit-base rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-unit-md shadow-sm">
+<div class="flex items-center gap-unit-md">
+<div class="w-8 h-8 rounded-full bg-primary-fixed/40 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[20px]">sensors</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">
+          Live tracking is coming soon. Connect market data to unlock real-time prices, movements, and Conviction Scores.
+        </p>
+</div>
+<div class="flex items-center gap-unit-sm shrink-0">
+<a class="flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-headline-sm text-headline-sm transition-colors" data-path="markets" href="#">
+<span>Explore Markets</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initWatchlistEngine() {
+    const tableContainer = document.getElementById('table-container');
+    const emptyStateView = document.getElementById('empty-state-view');
+    const toggleBtn = document.getElementById('toggle-view-state');
+    const tbody = document.getElementById('watchlist-tbody');
+    const summaryCount = document.getElementById('summary-count');
+    const badgeTotal = document.getElementById('badge-total-assets');
+    const searchInput = document.getElementById('watchlist-search');
+    const quickSearchInput = document.getElementById('quick-search-input');
+    const emptyAddBtn = document.getElementById('empty-state-add-btn');
+    const quickAddBtn = document.getElementById('quick-add-btn');
+
+    let isEmptyPreview = false;
+
+    function updateCounters() {
+      const rows = tbody.querySelectorAll('tr[data-symbol]');
+      const visibleCount = Array.from(rows).filter(r => r.style.display !== 'none').length;
+      const totalCount = rows.length;
+      
+      summaryCount.textContent = totalCount;
+      badgeTotal.textContent = totalCount + ' assets';
+
+      if (totalCount === 0) {
+        showEmpty(true);
+      }
+    }
+
+    function showEmpty(force) {
+      if (force || !isEmptyPreview) {
+        tableContainer.classList.add('hidden');
+        emptyStateView.classList.remove('hidden');
+        emptyStateView.classList.add('flex');
+        toggleBtn.textContent = 'Preview Active';
+        isEmptyPreview = true;
+      } else {
+        tableContainer.classList.remove('hidden');
+        emptyStateView.classList.add('hidden');
+        emptyStateView.classList.remove('flex');
+        toggleBtn.textContent = 'Preview Empty';
+        isEmptyPreview = false;
+      }
+    }
+
+    toggleBtn.addEventListener('click', function() {
+      showEmpty(!isEmptyPreview);
+    });
+
+    if (emptyAddBtn) {
+      emptyAddBtn.addEventListener('click', function() {
+        showEmpty(false);
+        quickSearchInput.focus();
+      });
+    }
+
+    if (quickAddBtn) {
+      quickAddBtn.addEventListener('click', function() {
+        quickSearchInput.focus();
+        quickSearchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+
+    // Attach removal actions
+    tbody.addEventListener('click', function(e) {
+      const btn = e.target.closest('.remove-asset-btn');
+      if (!btn) return;
+      const targetSymbol = btn.getAttribute('data-target');
+      const row = tbody.querySelector('tr[data-symbol="' + targetSymbol + '"]');
+      if (row) {
+        row.remove();
+        updateCounters();
+      }
+    });
+
+    // Preset addition from right sidebar
+    const popularList = document.getElementById('popular-assets-list');
+    popularList.addEventListener('click', function(e) {
+      const addBtn = e.target.closest('.add-preset-btn');
+      if (!addBtn) return;
+      const item = addBtn.closest('[data-symbol]');
+      const symbol = item.getAttribute('data-symbol');
+      const name = item.getAttribute('data-name');
+      const sector = item.getAttribute('data-sector');
+
+      // Check if already in table
+      if (tbody.querySelector('tr[data-symbol="' + symbol + '"]')) {
+        addBtn.textContent = 'Added';
+        setTimeout(() => { addBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]">add</span>Add'; }, 1200);
+        return;
+      }
+
+      // Add to table
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-symbol', symbol);
+      tr.className = 'hover:bg-surface-container-low/60 transition-colors';
+      tr.innerHTML = `
+        <td class="py-unit-md px-unit-lg">
+          <div class="flex flex-col">
+            <div class="flex items-center gap-unit-xs">
+              <span class="font-headline-sm text-headline-sm text-on-surface">${symbol}</span>
+              <span class="px-1.5 py-0.5 rounded bg-surface-container font-mono-data-sm text-[10px] text-secondary font-medium">NSE</span>
+            </div>
+            <span class="font-body-sm text-body-sm text-secondary">${name} &bull; ${sector}</span>
+          </div>
+        </td>
+        <td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">&mdash;</td>
+        <td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">&mdash;</td>
+        <td class="py-unit-md px-unit-md text-right font-mono-data-md text-mono-data-md text-secondary">&mdash; / 100</td>
+        <td class="py-unit-md px-unit-md text-center">
+          <span class="inline-flex items-center gap-1 px-unit-sm py-unit-2xs rounded bg-surface-container-high text-secondary font-mono-data-sm text-mono-data-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            Awaiting Data
+          </span>
+        </td>
+        <td class="py-unit-md px-unit-lg text-right">
+          <div class="flex items-center justify-end gap-unit-xs">
+            <button type="button" class="p-1 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" title="Asset parameters">
+              <span class="material-symbols-outlined text-[18px]">more_vert</span>
+            </button>
+            <button type="button" class="remove-asset-btn p-1 rounded text-secondary hover:text-error hover:bg-error-container/30 transition-colors" data-target="${symbol}" title="Remove from watchlist">
+              <span class="material-symbols-outlined text-[18px]">delete</span>
+            </button>
+          </div>
+        </td>
+      `;
+      tbody.prepend(tr);
+      
+      if (isEmptyPreview) {
+        showEmpty(false);
+      }
+      
+      updateCounters();
+      addBtn.textContent = 'Added';
+      setTimeout(() => { addBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]">add</span>Add'; }, 1200);
+    });
+
+    // Filter table
+    searchInput.addEventListener('input', function(e) {
+      const term = e.target.value.toLowerCase().trim();
+      const rows = tbody.querySelectorAll('tr[data-symbol]');
+      rows.forEach(r => {
+        const text = r.innerText.toLowerCase();
+        r.style.display = text.includes(term) ? '' : 'none';
+      });
+    });
+
+    // Filter quick-add
+    quickSearchInput.addEventListener('input', function(e) {
+      const term = e.target.value.toLowerCase().trim();
+      const items = popularList.querySelectorAll('[data-symbol]');
+      items.forEach(item => {
+        const text = item.innerText.toLowerCase();
+        item.style.display = text.includes(term) ? '' : 'none';
+      });
+    });
+
+  })();
+</script></main></div></body></html>

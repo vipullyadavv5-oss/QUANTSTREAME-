@@ -1,0 +1,423 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-surface": "#161b2a", "tertiary-container": "#00855b", "surface-variant": "#dee1f7", "error-container": "#ffdad6", "on-tertiary-fixed": "#002113", "on-primary-fixed-variant": "#004e5f", "on-tertiary": "#ffffff", "on-secondary-container": "#5e6475", "outline": "#6e797d", "surface-container-low": "#f2f3ff", "on-primary-fixed": "#001f27", "inverse-surface": "#2b3040", "surface-container-high": "#e3e7fd", "surface-container-highest": "#dee1f7", "on-background": "#161b2a", "error": "#ba1a1a", "on-secondary": "#ffffff", "surface-bright": "#faf8ff", "on-error-container": "#93000a", "secondary-fixed-dim": "#c0c6da", "on-primary-container": "#fafdff", "outline-variant": "#bdc8cd", "on-secondary-fixed": "#151b2a", "on-error": "#ffffff", "surface-tint": "#00677d", "primary": "#00657a", "tertiary": "#006947", "primary-fixed-dim": "#65d4f5", "primary-container": "#007f9a", "on-surface-variant": "#3d484d", "primary-fixed": "#b3ebff", "surface-container-lowest": "#ffffff", "on-tertiary-container": "#f5fff6", "tertiary-fixed-dim": "#4edea3", "on-tertiary-fixed-variant": "#005236", "surface-dim": "#d5d9ee", "inverse-primary": "#65d4f5", "on-secondary-fixed-variant": "#414657", "background": "#faf8ff", "surface": "#faf8ff", "tertiary-fixed": "#6ffbbe", "secondary-container": "#dde2f7", "surface-container": "#eaedff", "secondary": "#585e6f", "secondary-fixed": "#dde2f7", "on-primary": "#ffffff", "inverse-on-surface": "#eef0ff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "unit-xs": "0.25rem", "unit-md": "0.75rem", "unit-sm": "0.5rem", "unit-base": "1rem", "unit-2xl": "2rem", "grid-gutter": "0.75rem", "grid-margin": "1.5rem", "unit-lg": "1.25rem", "unit-xl": "1.5rem", "unit-2xs": "0.125rem" }, "fontFamily": { "headline-md": ["Inter"], "body-md": ["Inter"], "mono-data-lg": ["JetBrains Mono"], "mono-data-sm": ["JetBrains Mono"], "body-lg": ["Inter"], "body-sm": ["Inter"], "display-xl": ["Inter"], "headline-sm": ["Inter"], "mono-data-md": ["JetBrains Mono"], "headline-lg": ["Inter"], "label-caps": ["Inter"] }, "fontSize": { "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-md": ["13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "mono-data-lg": ["16px", { "lineHeight": "22px", "letterSpacing": "-0.02em", "fontWeight": "500" }], "mono-data-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0em", "fontWeight": "400" }], "body-lg": ["15px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" }], "display-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" }], "headline-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "mono-data-md": ["13px", { "lineHeight": "18px", "letterSpacing": "-0.015em", "fontWeight": "500" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" }], "label-caps": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen"><main class="w-full bg-surface min-h-screen flex flex-col justify-center items-center"><div class="flex flex-col w-full">
+<div class="flex w-full min-h-screen bg-background text-on-surface">
+<!-- Tactical Left Nav Rail -->
+<aside class="w-14 lg:w-60 flex-shrink-0 bg-surface-container-lowest flex flex-col justify-between shadow-sm z-20"><div class="flex flex-col">
+  <!-- Logo Unit -->
+  <div class="h-14 flex items-center px-4 lg:px-6 gap-3 bg-surface-container-low/40">
+    <div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary shadow-sm flex-shrink-0">
+      <span class="material-symbols-outlined text-xl">query_stats</span>
+    </div>
+    <div class="hidden lg:flex flex-col">
+      <span class="font-headline-sm text-headline-sm tracking-tight text-on-surface">QuantStream</span>
+      <span class="font-mono-data-sm text-[10px] text-secondary -mt-1 tracking-widest uppercase">Institutional</span>
+    </div>
+  </div>
+  <!-- Navigation Links -->
+  <nav class="p-2 lg:p-3 flex flex-col gap-1">
+    <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+      <span class="material-symbols-outlined text-lg">dashboard</span>
+      <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Dashboard</span>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2 rounded bg-primary-fixed/30 text-primary font-medium transition-colors shadow-sm" href="#">
+      <span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">insights</span>
+      <span class="hidden lg:inline font-headline-sm text-body-md font-semibold text-primary">Markets</span>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+      <span class="material-symbols-outlined text-lg">candlestick_chart</span>
+      <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Analysis</span>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+      <span class="material-symbols-outlined text-lg">bookmark</span>
+      <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Watchlist</span>
+    </a>
+    <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+      <span class="material-symbols-outlined text-lg">notifications</span>
+      <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Alerts</span>
+    </a>
+  </nav>
+</div>
+<!-- Clean User & Terminal Utility Footer -->
+<div class="p-2 lg:p-3 flex flex-col gap-1 border-t border-surface-container">
+  <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+    <span class="material-symbols-outlined text-lg">settings</span>
+    <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Settings</span>
+  </a>
+  <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+    <span class="material-symbols-outlined text-lg">account_circle</span>
+    <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Profile</span>
+  </a>
+  <a class="flex items-center gap-3 px-3 py-2 rounded text-secondary hover:text-on-surface hover:bg-surface-container transition-colors" href="#">
+    <span class="material-symbols-outlined text-lg">logout</span>
+    <span class="hidden lg:inline font-headline-sm text-body-md font-medium">Logout</span>
+  </a>
+</div></aside>
+<!-- Center Analytical Workstation Canvas -->
+<div class="flex-1 flex flex-col min-w-0 bg-surface">
+<!-- Top Action Bar -->
+<header class="h-16 px-6 lg:px-8 flex items-center justify-between bg-surface-container-lowest shadow-sm gap-4">
+<div class="flex flex-col">
+<div class="flex items-center gap-3">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Markets</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-surface-container text-secondary font-mono-data-sm text-[11px] font-medium tracking-wide">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              DATA PIPELINE IN PROGRESS
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary hidden sm:block">Explore market movements and discover opportunities.</p>
+</div>
+<div class="flex items-center gap-3">
+<!-- Global Search Input -->
+<div class="relative w-48 sm:w-64 md:w-80">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary text-lg">search</span>
+<input class="w-full h-9 pl-9 pr-4 bg-surface-container-low rounded font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-lowest transition-colors shadow-inner" placeholder="Search stocks, indices..." type="text">
+</div>
+<!-- Notification Trigger -->
+<button class="w-9 h-9 flex items-center justify-center rounded bg-surface-container-low hover:bg-surface-container text-secondary hover:text-on-surface transition-colors relative" title="Notifications">
+<span class="material-symbols-outlined text-lg">notifications</span>
+<span class="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-primary"></span>
+</button>
+<!-- Terminal Control / Settings -->
+<button class="w-9 h-9 flex items-center justify-center rounded bg-surface-container-low hover:bg-surface-container text-secondary hover:text-on-surface transition-colors" title="Settings">
+<span class="material-symbols-outlined text-lg">tune</span>
+</button>
+</div>
+</header>
+<!-- Scrollable Analytical Viewport -->
+<div class="flex-1 overflow-y-auto p-6 lg:p-8 space-y-6 max-w-[1440px] w-full mx-auto">
+<!-- SECTION 1: MARKET OVERVIEW (INDICES) -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg">leaderboard</span>
+<h2 class="font-headline-sm text-headline-sm uppercase tracking-wider text-on-surface font-semibold">Market Overview</h2>
+</div>
+
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3"><!-- NIFTY 50 -->
+<div class="bg-surface-container-lowest p-5 rounded shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative overflow-hidden group">
+  <div class="flex items-center justify-between">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold">NIFTY 50</h3>
+    <span class="px-2 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </div>
+  <div class="my-4 flex items-baseline gap-3">
+    <span class="font-mono-data-lg text-2xl font-semibold text-on-surface">—</span>
+    <span class="font-mono-data-sm text-secondary">—</span>
+  </div>
+  <div class="h-8 w-full flex items-center justify-center bg-surface-container-low/40 rounded">
+    <svg class="w-full h-6 text-secondary/30" preserveAspectRatio="none" viewBox="0 0 200 24">
+      <path d="M0 12 Q50 12 100 12 T200 12" fill="none" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1.5"></path>
+    </svg>
+  </div>
+</div>
+<!-- SENSEX -->
+<div class="bg-surface-container-lowest p-5 rounded shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative overflow-hidden group">
+  <div class="flex items-center justify-between">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold">SENSEX</h3>
+    <span class="px-2 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </div>
+  <div class="my-4 flex items-baseline gap-3">
+    <span class="font-mono-data-lg text-2xl font-semibold text-on-surface">—</span>
+    <span class="font-mono-data-sm text-secondary">—</span>
+  </div>
+  <div class="h-8 w-full flex items-center justify-center bg-surface-container-low/40 rounded">
+    <svg class="w-full h-6 text-secondary/30" preserveAspectRatio="none" viewBox="0 0 200 24">
+      <path d="M0 12 Q50 12 100 12 T200 12" fill="none" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1.5"></path>
+    </svg>
+  </div>
+</div>
+<!-- BANK NIFTY -->
+<div class="bg-surface-container-lowest p-5 rounded shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative overflow-hidden group">
+  <div class="flex items-center justify-between">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold">BANK NIFTY</h3>
+    <span class="px-2 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </div>
+  <div class="my-4 flex items-baseline gap-3">
+    <span class="font-mono-data-lg text-2xl font-semibold text-on-surface">—</span>
+    <span class="font-mono-data-sm text-secondary">—</span>
+  </div>
+  <div class="h-8 w-full flex items-center justify-center bg-surface-container-low/40 rounded">
+    <svg class="w-full h-6 text-secondary/30" preserveAspectRatio="none" viewBox="0 0 200 24">
+      <path d="M0 12 Q50 12 100 12 T200 12" fill="none" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1.5"></path>
+    </svg>
+  </div>
+</div>
+<!-- NIFTY FIN SERVICE -->
+<div class="bg-surface-container-lowest p-5 rounded shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative overflow-hidden group">
+  <div class="flex items-center justify-between">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-bold">NIFTY FIN SERVICE</h3>
+    <span class="px-2 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </div>
+  <div class="my-4 flex items-baseline gap-3">
+    <span class="font-mono-data-lg text-2xl font-semibold text-on-surface">—</span>
+    <span class="font-mono-data-sm text-secondary">—</span>
+  </div>
+  <div class="h-8 w-full flex items-center justify-center bg-surface-container-low/40 rounded">
+    <svg class="w-full h-6 text-secondary/30" preserveAspectRatio="none" viewBox="0 0 200 24">
+      <path d="M0 12 Q50 12 100 12 T200 12" fill="none" stroke="currentColor" stroke-dasharray="3 3" stroke-width="1.5"></path>
+    </svg>
+  </div>
+</div></div>
+</section>
+<!-- SECTION 2: SECTOR CATEGORIES PILLS -->
+<section class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary">EXPLORE BY CLUSTER</span>
+
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">Large Cap</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">Banking</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">IT</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">Energy</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">Auto</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+<button class="bg-surface-container-lowest hover:bg-surface-container p-2.5 rounded text-left shadow-sm transition-colors flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-md font-semibold text-on-surface">Pharma</span>
+<span class="material-symbols-outlined text-secondary text-sm">north_east</span>
+</div>
+<span class="font-mono-data-sm text-[11px] text-secondary mt-1">Awaiting Data</span>
+</button>
+</div>
+</section>
+<!-- SECTION 3: MAIN WORKSPACE (2/3 + 1/3 ASYMMETRIC GRID) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- LEFT COLUMN: STOCKS TABLE (8 COLS) -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded shadow-sm overflow-hidden flex flex-col">
+<!-- Table Header Controls -->
+<div class="p-4 bg-surface-container-lowest flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Stocks</h3>
+<span class="px-2 py-0.5 rounded bg-surface-container font-mono-data-sm text-[11px] text-secondary">8 TRACKED</span>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<!-- Search within table -->
+<div class="relative w-40 sm:w-48">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-secondary text-sm">search</span>
+<input class="w-full h-8 pl-8 pr-3 bg-surface-container-low rounded font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none focus:bg-surface-container-lowest transition-colors shadow-inner" placeholder="Search stocks..." type="text">
+</div>
+<!-- Segmented Filter Pills -->
+<div class="flex p-0.5 bg-surface-container-low rounded">
+<button class="px-2.5 py-1 text-xs font-semibold rounded bg-surface-container-lowest text-primary shadow-xs">All</button>
+<button class="px-2.5 py-1 text-xs font-medium rounded text-secondary hover:text-on-surface transition-colors">Gainers</button>
+<button class="px-2.5 py-1 text-xs font-medium rounded text-secondary hover:text-on-surface transition-colors">Losers</button>
+<button class="px-2.5 py-1 text-xs font-medium rounded text-secondary hover:text-on-surface transition-colors">Most Active</button>
+</div>
+</div>
+</div>
+<!-- Tabular Viewport -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left table-fixed min-w-[560px]">
+<thead class="bg-surface-container-low/60 text-secondary font-label-caps text-label-caps uppercase h-8">
+<tr>
+<th class="w-2/5 px-4 font-semibold">Stock</th>
+<th class="w-1/6 px-4 text-right font-semibold">Price</th>
+<th class="w-1/6 px-4 text-right font-semibold">Change</th>
+<th class="w-1/6 px-4 text-right font-semibold">Volume</th>
+<th class="w-1/4 px-4 text-right font-semibold">Conviction</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-md text-on-surface"><!-- Row 1: RELIANCE -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">R</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">RELIANCE</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 2: TCS -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">T</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">TCS</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 3: INFY -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">I</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">INFY</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 4: HDFCBANK -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">H</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">HDFCBANK</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 5: ICICIBANK -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">I</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">ICICIBANK</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 6: BHARTIARTL -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">B</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">BHARTIARTL</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 7: ITC -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">I</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">ITC</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr>
+<!-- Row 8: SBIN -->
+<tr class="h-12 hover:bg-surface-container-low/50 transition-colors">
+  <td class="px-4 py-2.5">
+    <div class="flex items-center gap-3">
+      <div class="w-7 h-7 rounded bg-surface-container flex items-center justify-center font-mono-data-sm text-xs text-primary font-bold">S</div>
+      <span class="font-headline-sm text-body-md font-semibold text-on-surface">SBIN</span>
+    </div>
+  </td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right font-mono-data-md text-secondary">—</td>
+  <td class="px-4 py-2.5 text-right">
+    <span class="inline-flex px-2.5 py-0.5 rounded bg-surface-container-low text-secondary font-mono-data-sm text-[11px]">Awaiting Data</span>
+  </td>
+</tr></tbody>
+</table>
+</div>
+<!-- Table Pagination / Status Footer -->
+<div class="p-3 bg-surface-container-low/30 flex items-center justify-between text-xs text-secondary">
+<span class="">Showing 8 institutional watch items</span>
+
+</div>
+</div>
+<!-- RIGHT COLUMN: MOVERS & BREADTH (4 COLS) -->
+<div class="lg:col-span-4 flex flex-col gap-6"><!-- Market Movers Module -->
+<div class="bg-surface-container-lowest rounded shadow-sm p-5 flex flex-col">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="font-headline-md text-headline-md text-on-surface font-semibold">Market Movers</h3>
+    <span class="material-symbols-outlined text-secondary text-base">trending_up</span>
+  </div>
+  <!-- Segmented Tabs -->
+  <div class="flex p-0.5 bg-surface-container-low rounded mb-6">
+    <button class="flex-1 py-1.5 text-xs font-semibold rounded bg-surface-container-lowest text-primary shadow-xs">Top Gainers</button>
+    <button class="flex-1 py-1.5 text-xs font-medium rounded text-secondary hover:text-on-surface transition-colors">Top Losers</button>
+  </div>
+  <!-- Refined Empty State Block -->
+  <div class="py-14 px-4 flex flex-col items-center justify-center text-center bg-surface-container-low/20 rounded">
+    <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-secondary mb-3">
+      <span class="material-symbols-outlined text-2xl">sensors_off</span>
+    </div>
+    <h4 class="font-headline-sm text-body-md font-semibold text-on-surface">Awaiting Market Data</h4>
+    <p class="font-body-sm text-body-sm text-secondary mt-1.5 max-w-xs leading-relaxed">
+      Movers will appear here once live data is connected.
+    </p>
+  </div>
+</div></div>
+</div>
+<!-- SECTION 4: INFORMATIONAL BANNER -->
+<div class="bg-surface-container-lowest rounded shadow-sm p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4"><div class="flex items-start gap-4">
+  <div class="w-10 h-10 rounded bg-primary-fixed/40 text-primary flex items-center justify-center flex-shrink-0">
+    <span class="material-symbols-outlined text-xl">stream</span>
+  </div>
+  <div class="flex flex-col">
+    <h4 class="font-headline-md text-headline-md font-semibold text-on-surface">Live market intelligence is coming soon.</h4>
+    <p class="font-body-md text-body-md text-secondary mt-0.5">
+      Connect live market data to unlock real-time prices and signals.
+    </p>
+  </div>
+</div>
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded bg-primary text-on-primary font-headline-sm text-body-md font-medium hover:bg-primary/90 transition-colors shadow-sm flex-shrink-0" href="#">
+  <span class="">View Dashboard</span>
+  <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a></div>
+</div>
+</div>
+</div>
+</div></main>
+
+</body></html>

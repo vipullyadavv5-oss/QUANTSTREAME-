@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-container-highest": "#dee1f7", "primary": "#00657a", "on-tertiary-container": "#f5fff6", "on-tertiary-fixed": "#002113", "inverse-on-surface": "#eef0ff", "surface-variant": "#dee1f7", "error-container": "#ffdad6", "secondary-fixed-dim": "#c0c6da", "surface-container-high": "#e3e7fd", "on-primary-fixed": "#001f27", "on-primary-container": "#fafdff", "surface-tint": "#00677d", "on-surface": "#161b2a", "surface": "#faf8ff", "on-secondary-container": "#5e6475", "on-secondary-fixed": "#151b2a", "on-primary-fixed-variant": "#004e5f", "on-background": "#161b2a", "tertiary-fixed-dim": "#4edea3", "on-secondary-fixed-variant": "#414657", "on-tertiary": "#ffffff", "tertiary-fixed": "#6ffbbe", "on-surface-variant": "#3d484d", "inverse-surface": "#2b3040", "secondary-container": "#dde2f7", "primary-fixed": "#b3ebff", "background": "#faf8ff", "surface-container-low": "#f2f3ff", "primary-container": "#007f9a", "primary-fixed-dim": "#65d4f5", "on-error-container": "#93000a", "secondary": "#585e6f", "outline": "#6e797d", "outline-variant": "#bdc8cd", "on-primary": "#ffffff", "error": "#ba1a1a", "on-secondary": "#ffffff", "tertiary-container": "#00855b", "surface-container-lowest": "#ffffff", "tertiary": "#006947", "on-error": "#ffffff", "surface-bright": "#faf8ff", "secondary-fixed": "#dde2f7", "on-tertiary-fixed-variant": "#005236", "surface-container": "#eaedff", "surface-dim": "#d5d9ee", "inverse-primary": "#65d4f5" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "unit-xl": "1.5rem", "unit-lg": "1.25rem", "grid-gutter": "0.75rem", "unit-2xl": "2rem", "unit-base": "1rem", "unit-md": "0.75rem", "unit-sm": "0.5rem", "unit-xs": "0.25rem", "unit-2xs": "0.125rem", "grid-margin": "1.5rem" }, "fontFamily": { "body-sm": [ "Inter" ], "headline-lg": [ "Inter" ], "headline-sm": [ "Inter" ], "mono-data-md": [ "JetBrains Mono" ], "body-lg": [ "Inter" ], "mono-data-sm": [ "JetBrains Mono" ], "body-md": [ "Inter" ], "label-caps": [ "Inter" ], "display-xl": [ "Inter" ], "mono-data-lg": [ "JetBrains Mono" ], "headline-md": [ "Inter" ] }, "fontSize": { "body-sm": [ "12px", { "lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-lg": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.025em", "fontWeight": "600" } ], "headline-sm": [ "15px", { "lineHeight": "20px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "mono-data-md": [ "13px", { "lineHeight": "18px", "letterSpacing": "-0.015em", "fontWeight": "500" } ], "body-lg": [ "15px", { "lineHeight": "22px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "mono-data-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0em", "fontWeight": "400" } ], "body-md": [ "13px", { "lineHeight": "18px", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" } ], "display-xl": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.03em", "fontWeight": "600" } ], "mono-data-lg": [ "16px", { "lineHeight": "22px", "letterSpacing": "-0.02em", "fontWeight": "500" } ], "headline-md": [ "18px", { "lineHeight": "24px", "letterSpacing": "-0.02em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-md border-b border-outline-variant"><div class="h-16 w-full max-w-[1440px] mx-auto px-grid-margin flex items-center justify-between gap-unit-base"><div class="flex items-center gap-unit-lg shrink-0"><a class="flex items-center gap-unit-sm" data-path="markets" href="#"><img alt="QuantStream Desktop Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgsX7B78D5TwpV5-YTb6oESs-yEnbwwJkXbYdQeZBSQ-N2IKrqzU2dLKWeTz3GrYO4crANobcWlZeEgWpnEovw13AcS-i-ueH6rN6jW_WuXfxXnSjdmMDK6JWhR3tPFB0Hj0h98_NYziS2nomzCT6CGPOpij35Mkoe3EyuCI9tadnzh6et5RGHVDQ2RMQSRo6y05elPKIQC6SPK8819w_yd7wGnHuwxB5bDGpXr1wUI4t1MlpzBtZS"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-semibold">QuantStream</span></a><div class="hidden xl:flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-surface-container border border-outline-variant/60 font-mono-data-sm text-mono-data-sm text-tertiary"><span class="inline-block w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span><span>NSE L1 CONNECTED • 4ms</span></div></div><nav class="hidden lg:flex items-center gap-unit-lg h-full" data-active-classes="text-primary font-semibold border-b-2 border-primary"><a aria-current="page" class="py-unit-base transition-colors text-primary font-semibold border-b-2 border-primary" data-path="markets" href="#">Markets</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md py-unit-base transition-colors" data-path="analytics" href="#">Analytics</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md py-unit-base transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md py-unit-base transition-colors" data-path="features" href="#">Features</a><a class="text-on-surface-variant hover:text-on-surface font-body-md text-body-md py-unit-base transition-colors" data-path="institutional-about" href="#">Institutional About</a></nav><div class="flex items-center gap-unit-md shrink-0"><button class="hidden sm:flex items-center justify-between gap-unit-sm px-unit-sm py-unit-xs bg-surface-container border border-outline-variant rounded text-on-surface-variant hover:text-on-surface hover:border-outline transition-colors" type="button"><div class="flex items-center gap-unit-xs"><span class="material-symbols-outlined text-[16px]">search</span><span class="font-body-sm text-body-sm">Search symbols, models...</span></div><kbd class="font-mono-data-sm text-mono-data-sm px-unit-xs py-unit-2xs bg-surface-container-lowest border border-outline-variant/70 rounded text-on-surface-variant shadow-sm">&amp;#8984;K</kbd></button><div class="h-4 w-px bg-outline-variant hidden sm:block"></div><a class="text-on-surface-variant hover:text-on-surface font-headline-sm text-headline-sm px-unit-xs transition-colors" data-path="login" href="#">Login</a><a class="inline-flex items-center justify-center px-unit-base py-unit-xs bg-primary text-on-primary font-headline-sm text-headline-sm rounded hover:bg-primary-container transition-colors shadow-sm" data-path="get-started" href="#">Get Started</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Analysis Workspace Container -->
+<div class="w-full max-w-[1440px] mx-auto px-grid-margin py-unit-xl flex flex-col gap-unit-xl">
+<!-- Screen Title & Status Strip -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-unit-base bg-surface-container-lowest p-unit-xl rounded-xl shadow-sm">
+<div class="flex flex-col gap-unit-xs">
+<div class="flex items-center gap-unit-sm">
+<span class="px-unit-sm py-unit-2xs rounded bg-surface-container text-primary font-mono-data-sm text-mono-data-sm font-semibold tracking-wider uppercase">
+            QuantStream Studio
+          </span>
+<div class="flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-primary-fixed/40 text-primary font-mono-data-sm text-mono-data-sm font-medium">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>DATA PIPELINE IN PROGRESS</span>
+</div>
+</div>
+<h1 class="font-display-xl text-display-xl text-on-surface font-semibold tracking-tight">Analysis</h1>
+<p class="font-body-lg text-body-lg text-secondary">Understand the signals behind the market.</p>
+</div>
+<!-- Quick Global Asset Search Trigger -->
+<div class="w-full md:w-80">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-unit-sm text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-unit-base py-unit-sm bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md rounded shadow-inner focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all" placeholder="Select an asset to analyze" type="text"/>
+<span class="absolute right-unit-sm px-unit-xs py-unit-2xs bg-surface-container text-secondary font-mono-data-sm text-mono-data-sm rounded">/</span>
+</div>
+</div>
+</div>
+<!-- Asset Selection Bar -->
+<div class="flex flex-col gap-unit-md bg-surface-container-lowest p-unit-lg rounded-xl shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-unit-base">
+<div class="flex items-center gap-unit-sm">
+<div class="w-8 h-8 rounded bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</div>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Select an Asset</h2>
+<p class="font-body-sm text-body-sm text-secondary">Choose an instrument to initialize deterministic indicator modeling</p>
+</div>
+</div>
+<!-- Search input inside selector -->
+<div class="relative flex items-center w-full lg:w-72">
+<span class="material-symbols-outlined absolute left-unit-sm text-outline text-[18px]">search</span>
+<input class="w-full pl-9 pr-unit-sm py-unit-xs bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm rounded focus:outline-none focus:bg-surface-container-lowest transition-all" id="asset-input" placeholder="Search stocks, indices..." type="text"/>
+</div>
+</div>
+<!-- Quick chips / popular selections -->
+<div class="flex flex-wrap items-center gap-unit-sm pt-unit-xs">
+<span class="font-label-caps text-label-caps uppercase text-secondary mr-unit-xs">Market Core:</span>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-primary text-on-primary font-mono-data-sm text-mono-data-sm shadow-sm transition-all" data-symbol="NIFTY 50" data-tag="INDEX • NSE" type="button">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span class="font-semibold">NIFTY 50</span>
+<span class="text-on-primary/70 text-[10px] ml-unit-2xs">INDEX</span>
+</button>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all" data-symbol="SENSEX" data-tag="INDEX • BSE" type="button">
+<span>SENSEX</span>
+<span class="text-secondary text-[10px] ml-unit-2xs">BSE</span>
+</button>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all" data-symbol="BANK NIFTY" data-tag="SECTOR • NSE" type="button">
+<span>BANK NIFTY</span>
+<span class="text-secondary text-[10px] ml-unit-2xs">NSE</span>
+</button>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all" data-symbol="RELIANCE" data-tag="EQUITY • NSE" type="button">
+<span>RELIANCE</span>
+<span class="text-secondary text-[10px] ml-unit-2xs">ENERGY</span>
+</button>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all" data-symbol="TCS" data-tag="EQUITY • NSE" type="button">
+<span>TCS</span>
+<span class="text-secondary text-[10px] ml-unit-2xs">TECH</span>
+</button>
+<button class="asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all" data-symbol="INFY" data-tag="EQUITY • NSE" type="button">
+<span>INFY</span>
+<span class="text-secondary text-[10px] ml-unit-2xs">TECH</span>
+</button>
+</div>
+</div>
+<!-- MAIN CONTENT GRID (2 COLUMNS: ~65% / ~35%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-unit-xl items-start">
+<!-- LEFT COLUMN: Primary Workspace (~65%) -->
+<div class="lg:col-span-8 flex flex-col gap-unit-xl">
+<!-- 1. Large Chart Card: Price & Technical Analysis -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-unit-lg flex flex-col gap-unit-base">
+<!-- Chart Header & Active Instrument Details -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-unit-md pb-unit-md bg-surface-container-low/40 p-unit-md rounded-lg">
+<div class="flex items-center gap-unit-md">
+<div class="w-10 h-10 rounded bg-primary-fixed/30 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">query_stats</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-unit-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-surface font-semibold" id="active-asset-title">NIFTY 50</h2>
+<span class="px-unit-sm py-unit-2xs rounded bg-surface-container text-secondary font-mono-data-sm text-mono-data-sm" id="active-asset-tag">
+                    INDEX • NSE
+                  </span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary">Price &amp; Technical Analysis Canvas</span>
+</div>
+</div>
+<!-- Timeframe controls -->
+<div class="flex items-center bg-surface-container-low p-unit-2xs rounded">
+<button class="timeframe-btn px-unit-sm py-unit-2xs rounded bg-surface-container-lowest text-primary font-mono-data-sm text-mono-data-sm font-semibold shadow-sm" type="button">1D</button>
+<button class="timeframe-btn px-unit-sm py-unit-2xs rounded text-secondary hover:text-on-surface font-mono-data-sm text-mono-data-sm transition-colors" type="button">1W</button>
+<button class="timeframe-btn px-unit-sm py-unit-2xs rounded text-secondary hover:text-on-surface font-mono-data-sm text-mono-data-sm transition-colors" type="button">1M</button>
+<button class="timeframe-btn px-unit-sm py-unit-2xs rounded text-secondary hover:text-on-surface font-mono-data-sm text-mono-data-sm transition-colors" type="button">3M</button>
+<button class="timeframe-btn px-unit-sm py-unit-2xs rounded text-secondary hover:text-on-surface font-mono-data-sm text-mono-data-sm transition-colors" type="button">1Y</button>
+</div>
+</div>
+<!-- Indicator Filter Bar -->
+<div class="flex items-center justify-between overflow-x-auto gap-unit-sm py-unit-xs">
+<div class="flex items-center gap-unit-xs">
+<button class="indicator-tab px-unit-md py-unit-xs rounded bg-primary text-on-primary font-body-sm text-body-sm font-medium shadow-sm flex items-center gap-unit-xs" type="button">
+<span class="material-symbols-outlined text-[16px]">stacked_line_chart</span>
+<span>Price</span>
+</button>
+<button class="indicator-tab px-unit-md py-unit-xs rounded bg-surface-container-low text-secondary hover:text-on-surface font-body-sm text-body-sm transition-colors" type="button">
+                RSI
+              </button>
+<button class="indicator-tab px-unit-md py-unit-xs rounded bg-surface-container-low text-secondary hover:text-on-surface font-body-sm text-body-sm transition-colors" type="button">
+                MACD
+              </button>
+<button class="indicator-tab px-unit-md py-unit-xs rounded bg-surface-container-low text-secondary hover:text-on-surface font-body-sm text-body-sm transition-colors" type="button">
+                Moving Average
+              </button>
+<button class="indicator-tab px-unit-md py-unit-xs rounded bg-surface-container-low text-secondary hover:text-on-surface font-body-sm text-body-sm transition-colors" type="button">
+                Volume
+              </button>
+</div>
+<div class="hidden sm:flex items-center gap-unit-xs text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="material-symbols-outlined text-[16px]">lock_clock</span>
+<span>FEED PAUSED</span>
+</div>
+</div>
+<!-- Empty Chart Canvas Area -->
+<div class="relative w-full h-80 sm:h-96 rounded-lg bg-surface-container-low/50 overflow-hidden flex flex-col items-center justify-center p-unit-xl">
+<!-- Subtle Technical Chart Blueprint / Grid Lines (SVG) -->
+<svg class="absolute inset-0 w-full h-full text-surface-container-highest/60" preserveaspectratio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="36" id="analysis-grid" patternunits="userSpaceOnUse" width="48">
+<path d="M 48 0 L 0 0 0 36" fill="none" stroke="currentColor" stroke-dasharray="2,2" stroke-width="0.8"></path>
+</pattern>
+<lineargradient id="chart-ghost" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#00657a" stop-opacity="0.04"></stop>
+<stop offset="50%" stop-color="#00657a" stop-opacity="0.12"></stop>
+<stop offset="100%" stop-color="#00657a" stop-opacity="0.04"></stop>
+</lineargradient>
+</defs>
+<rect fill="url(#analysis-grid)" height="100%" width="100%"></rect>
+<!-- Calm neutral dashed baseline representing awaiting price series -->
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="6,6" stroke-width="1.5" x1="0" x2="100%" y1="52%" y2="52%"></line>
+<line class="text-outline-variant/40" stroke="currentColor" stroke-dasharray="3,3" stroke-width="0.8" x1="0" x2="100%" y1="28%" y2="28%"></line>
+<line class="text-outline-variant/40" stroke="currentColor" stroke-dasharray="3,3" stroke-width="0.8" x1="0" x2="100%" y1="76%" y2="76%"></line>
+<!-- Ghost waveform indicating technical channel standby -->
+<path d="M0,190 Q120,165 240,185 T480,180 T720,195 T960,175 T1200,185 L1200,320 L0,320 Z" fill="url(#chart-ghost)"></path>
+</svg>
+<!-- Centered Empty State Box -->
+<div class="relative z-10 flex flex-col items-center text-center max-w-sm p-unit-lg bg-surface-container-lowest/90 backdrop-blur-md rounded-xl shadow-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary mb-unit-sm">
+<span class="material-symbols-outlined text-[28px]">monitoring</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold mb-unit-2xs">Awaiting Market Data</h3>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+                Technical analysis and multi-interval candlestick telemetry will appear here once live data is connected.
+              </p>
+<div class="mt-unit-md flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-surface-container-low text-secondary font-mono-data-sm text-mono-data-sm">
+<span class="material-symbols-outlined text-[14px]">hourglass_empty</span>
+<span>Calculators idling</span>
+</div>
+</div>
+<!-- Y-Axis Standby Scales -->
+<div class="absolute right-unit-sm top-unit-base flex flex-col items-end gap-unit-lg text-secondary/60 font-mono-data-sm text-mono-data-sm pointer-events-none">
+<span>—</span>
+<span>—</span>
+<span>—</span>
+<span>—</span>
+<span>—</span>
+</div>
+</div>
+<!-- Chart Sub-Footer -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-unit-sm pt-unit-xs text-secondary font-mono-data-sm text-mono-data-sm">
+<div class="flex items-center gap-unit-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Active Overlay: <strong class="text-on-surface font-medium">None • Standby Mode</strong></span>
+</div>
+<div class="flex items-center gap-unit-md text-outline">
+<span>RESOLUTION: AUTO</span>
+<span>•</span>
+<span>SOURCE: NSE L1 PIPELINE</span>
+</div>
+</div>
+</div>
+<!-- 2. Signal Summary Section -->
+<div class="flex flex-col gap-unit-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-unit-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">insights</span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">Signal Summary</h2>
+</div>
+<span class="font-mono-data-sm text-mono-data-sm text-secondary">Awaiting Core Vectors</span>
+</div>
+<!-- 4 Horizontal Compact Metric Cards -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-unit-base">
+<!-- Trend Card -->
+<div class="bg-surface-container-lowest p-unit-base rounded-xl shadow-sm flex flex-col justify-between h-32 hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Trend</span>
+<span class="w-7 h-7 rounded bg-surface-container-low flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">trending_flat</span>
+</span>
+</div>
+<div class="flex flex-col gap-unit-2xs">
+<span class="font-mono-data-lg text-mono-data-lg text-on-surface font-semibold">—</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-unit-2xs">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+                  Awaiting Data
+                </span>
+</div>
+</div>
+<!-- Momentum Card -->
+<div class="bg-surface-container-lowest p-unit-base rounded-xl shadow-sm flex flex-col justify-between h-32 hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Momentum</span>
+<span class="w-7 h-7 rounded bg-surface-container-low flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">speed</span>
+</span>
+</div>
+<div class="flex flex-col gap-unit-2xs">
+<span class="font-mono-data-lg text-mono-data-lg text-on-surface font-semibold">—</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-unit-2xs">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+                  Awaiting Data
+                </span>
+</div>
+</div>
+<!-- Volatility Card -->
+<div class="bg-surface-container-lowest p-unit-base rounded-xl shadow-sm flex flex-col justify-between h-32 hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Volatility</span>
+<span class="w-7 h-7 rounded bg-surface-container-low flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">waterfall_chart</span>
+</span>
+</div>
+<div class="flex flex-col gap-unit-2xs">
+<span class="font-mono-data-lg text-mono-data-lg text-on-surface font-semibold">—</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-unit-2xs">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+                  Awaiting Data
+                </span>
+</div>
+</div>
+<!-- Volume Card -->
+<div class="bg-surface-container-lowest p-unit-base rounded-xl shadow-sm flex flex-col justify-between h-32 hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-wider">Volume</span>
+<span class="w-7 h-7 rounded bg-surface-container-low flex items-center justify-center text-outline">
+<span class="material-symbols-outlined text-[16px]">bar_chart</span>
+</span>
+</div>
+<div class="flex flex-col gap-unit-2xs">
+<span class="font-mono-data-lg text-mono-data-lg text-on-surface font-semibold">—</span>
+<span class="font-body-sm text-body-sm text-secondary flex items-center gap-unit-2xs">
+<span class="w-1.5 h-1.5 rounded-full bg-outline-variant"></span>
+                  Awaiting Data
+                </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Tactical Analytics Dock (~35%) -->
+<div class="lg:col-span-4 flex flex-col gap-unit-xl">
+<!-- 1. Conviction Score Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-unit-lg flex flex-col gap-unit-lg">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">Conviction Score</h2>
+<span class="font-body-sm text-body-sm text-secondary">Aggregated Quantitative Confidence</span>
+</div>
+<span class="px-unit-sm py-unit-2xs rounded bg-surface-container-low text-secondary font-mono-data-sm text-mono-data-sm">
+              Awaiting Data
+            </span>
+</div>
+<!-- Standby Gauge Visualization -->
+<div class="flex flex-col items-center justify-center py-unit-md bg-surface-container-low/30 rounded-xl relative">
+<div class="relative w-44 h-44 flex items-center justify-center">
+<!-- Neutral standby circular track -->
+<svg class="w-full h-full -rotate-90" viewbox="0 0 120 120">
+<circle class="text-surface-container-highest" cx="60" cy="60" fill="none" r="50" stroke="currentColor" stroke-width="7"></circle>
+<!-- Subtle dotted segment previewing the meter ring -->
+<circle class="text-outline-variant" cx="60" cy="60" fill="none" r="50" stroke="currentColor" stroke-dasharray="4 8" stroke-width="7"></circle>
+</svg>
+<!-- Prominent Center Typography -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-mono-data-lg text-display-xl text-on-surface font-semibold tracking-tight">—</span>
+<span class="font-mono-data-sm text-mono-data-sm text-secondary mt-unit-2xs">/ 100</span>
+<span class="font-label-caps text-[10px] uppercase text-outline mt-unit-xs">CALIBRATING</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-secondary text-center px-unit-base mt-unit-sm">
+              Confidence engine operates across cross-asset correlations, momentum, and volume profile weightings.
+            </p>
+</div>
+<!-- Clean Signal Component Rows -->
+<div class="flex flex-col gap-unit-xs pt-unit-xs">
+<span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider mb-unit-xs">Input Factors</span>
+<div class="flex items-center justify-between p-unit-sm bg-surface-container-low rounded">
+<div class="flex items-center gap-unit-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Trend Alignment</span>
+</div>
+<span class="font-mono-data-md text-mono-data-md text-secondary">—</span>
+</div>
+<div class="flex items-center justify-between p-unit-sm bg-surface-container-low rounded">
+<div class="flex items-center gap-unit-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Momentum Vector</span>
+</div>
+<span class="font-mono-data-md text-mono-data-md text-secondary">—</span>
+</div>
+<div class="flex items-center justify-between p-unit-sm bg-surface-container-low rounded">
+<div class="flex items-center gap-unit-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Volatility Regime</span>
+</div>
+<span class="font-mono-data-md text-mono-data-md text-secondary">—</span>
+</div>
+<div class="flex items-center justify-between p-unit-sm bg-surface-container-low rounded">
+<div class="flex items-center gap-unit-xs">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Volume Confirmation</span>
+</div>
+<span class="font-mono-data-md text-mono-data-md text-secondary">—</span>
+</div>
+</div>
+</div>
+<!-- 2. QuantStream Insight Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-unit-lg flex flex-col gap-unit-base relative overflow-hidden">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-unit-xs">
+<div class="w-7 h-7 rounded bg-primary-fixed/30 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">auto_awesome</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">QuantStream Insight</h2>
+</div>
+<span class="font-mono-data-sm text-mono-data-sm text-secondary">AI HEURISTIC</span>
+</div>
+<!-- Empty state narrative message -->
+<div class="p-unit-base bg-surface-container-low/60 rounded-lg flex flex-col gap-unit-xs">
+<div class="flex items-center gap-unit-xs text-primary">
+<span class="material-symbols-outlined text-[16px]">info</span>
+<span class="font-headline-sm text-headline-sm font-semibold">Standby Status</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface font-medium">
+              Insight will appear once market data is available.
+            </p>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+              QuantStream combines technical signals into a single interpretable view, filtering spurious market noise.
+            </p>
+</div>
+<div class="flex items-center justify-between p-unit-sm bg-surface-container-lowest rounded shadow-sm text-secondary font-mono-data-sm text-mono-data-sm">
+<span>SIGNAL DISCLOSURE:</span>
+<span class="text-on-surface font-semibold">No Active Signal (Standby)</span>
+</div>
+</div>
+<!-- Macro Index Reference Widget -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-unit-lg flex flex-col gap-unit-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Exchange Core</span>
+<span class="font-mono-data-sm text-mono-data-sm text-primary">NSE INDIA</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            All analytical models adhere to zero-noise institutional filters. Quantitative pipelines remain synchronized with National Stock Exchange trading hours.
+          </p>
+</div>
+</div>
+</div>
+<!-- BOTTOM INFORMATION BANNER -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-unit-xl flex flex-col md:flex-row md:items-center justify-between gap-unit-xl">
+<div class="flex items-start md:items-center gap-unit-lg">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed/40 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">electric_bolt</span>
+</div>
+<div class="flex flex-col gap-unit-2xs">
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold">Live analysis is coming soon.</h2>
+<p class="font-body-md text-body-md text-secondary">
+            Connect market data to unlock technical indicators and Conviction Scores for over 2,400 listed equities and indices.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-unit-md shrink-0">
+<a class="inline-flex items-center gap-unit-xs px-unit-lg py-unit-sm bg-primary text-on-primary font-headline-sm text-headline-sm rounded hover:bg-primary-container shadow-sm transition-all" data-path="markets" href="#">
+<span>Explore Markets</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-unit-xs px-unit-lg py-unit-sm bg-surface-container text-on-surface font-headline-sm text-headline-sm rounded hover:bg-surface-container-high transition-colors" data-path="dashboard" href="#">
+<span>Back to Dashboard</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive asset selector chip switching
+  document.querySelectorAll('.asset-chip').forEach(button => {
+    button.addEventListener('click', () => {
+      const symbol = button.getAttribute('data-symbol');
+      const tag = button.getAttribute('data-tag');
+
+      // Update Title & Tag
+      const titleEl = document.getElementById('active-asset-title');
+      const tagEl = document.getElementById('active-asset-tag');
+      if (titleEl && tagEl) {
+        titleEl.textContent = symbol;
+        tagEl.textContent = tag;
+      }
+
+      // Reset all buttons styling
+      document.querySelectorAll('.asset-chip').forEach(btn => {
+        btn.className = 'asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-surface-container-low text-on-surface hover:bg-surface-container font-mono-data-sm text-mono-data-sm transition-all';
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (icon) icon.remove();
+      });
+
+      // Activate clicked button
+      button.className = 'asset-chip group flex items-center gap-unit-xs px-unit-md py-unit-xs rounded bg-primary text-on-primary font-mono-data-sm text-mono-data-sm shadow-sm transition-all';
+      const checkIcon = document.createElement('span');
+      checkIcon.className = 'material-symbols-outlined text-[14px]';
+      checkIcon.textContent = 'check_circle';
+      button.prepend(checkIcon);
+    });
+  });
+
+  // Timeframe switchers
+  document.querySelectorAll('.timeframe-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.timeframe-btn').forEach(b => {
+        b.className = 'timeframe-btn px-unit-sm py-unit-2xs rounded text-secondary hover:text-on-surface font-mono-data-sm text-mono-data-sm transition-colors';
+      });
+      btn.className = 'timeframe-btn px-unit-sm py-unit-2xs rounded bg-surface-container-lowest text-primary font-mono-data-sm text-mono-data-sm font-semibold shadow-sm';
+    });
+  });
+
+  // Indicator tabs
+  document.querySelectorAll('.indicator-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.indicator-tab').forEach(t => {
+        t.className = 'indicator-tab px-unit-md py-unit-xs rounded bg-surface-container-low text-secondary hover:text-on-surface font-body-sm text-body-sm transition-colors';
+      });
+      tab.className = 'indicator-tab px-unit-md py-unit-xs rounded bg-primary text-on-primary font-body-sm text-body-sm font-medium shadow-sm flex items-center gap-unit-xs';
+    });
+  });
+</script></main><footer class="w-full bg-surface-container-low border-t border-outline-variant mt-unit-2xl"><div class="w-full max-w-[1440px] mx-auto px-grid-margin py-unit-2xl"><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-unit-xl pb-unit-2xl border-b border-outline-variant"><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Product</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Institutional Workspace</li><li class="hover:text-on-surface cursor-pointer">Order Router</li><li class="hover:text-on-surface cursor-pointer">Algorithm Studio</li><li class="hover:text-on-surface cursor-pointer">Quant Stream Feed</li><li class="hover:text-on-surface cursor-pointer">API Documentation</li></ul></div><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Markets</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Equities L1/L2</li><li class="hover:text-on-surface cursor-pointer">Fixed Income &amp; Yield</li><li class="hover:text-on-surface cursor-pointer">Options Surface</li><li class="hover:text-on-surface cursor-pointer">FX Liquidity Pools</li><li class="hover:text-on-surface cursor-pointer">Global Macro Indices</li></ul></div><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Analytics</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Vol Surface Modeling</li><li class="hover:text-on-surface cursor-pointer">Cross-Asset Correlation</li><li class="hover:text-on-surface cursor-pointer">Dark Pool Estimator</li><li class="hover:text-on-surface cursor-pointer">Microstructure Depth</li><li class="hover:text-on-surface cursor-pointer">Backtest Engine</li></ul></div><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Framework</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Colocation Nodes</li><li class="hover:text-on-surface cursor-pointer">Sub-millisecond Bus</li><li class="hover:text-on-surface cursor-pointer">FIX Protocol 5.0 SP2</li><li class="hover:text-on-surface cursor-pointer">Security Hardening</li><li class="hover:text-on-surface cursor-pointer">Failover Architecture</li></ul></div><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Company</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Institutional About</li><li class="hover:text-on-surface cursor-pointer">Engineering Careers</li><li class="hover:text-on-surface cursor-pointer">Research Papers</li><li class="hover:text-on-surface cursor-pointer">Press &amp; Wire</li><li class="hover:text-on-surface cursor-pointer">Contact Prime Broker</li></ul></div><div class="flex flex-col gap-unit-sm"><span class="font-label-caps text-label-caps uppercase text-secondary tracking-wider">Legal</span><ul class="flex flex-col gap-unit-xs font-body-sm text-body-sm text-on-surface-variant"><li class="hover:text-on-surface cursor-pointer">Master Service Agreement</li><li class="hover:text-on-surface cursor-pointer">SIPC / FINRA Rules</li><li class="hover:text-on-surface cursor-pointer">Market Risk Schedule</li><li class="hover:text-on-surface cursor-pointer">Privacy &amp; Telemetry</li><li class="hover:text-on-surface cursor-pointer">Regulatory Disclosures</li></ul></div></div><div class="py-unit-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-unit-md border-b border-outline-variant"><div class="flex items-center gap-unit-sm"><div class="flex items-center gap-unit-xs px-unit-sm py-unit-2xs rounded bg-surface-container border border-outline-variant font-mono-data-sm text-mono-data-sm text-on-surface"><span class="inline-block w-2 h-2 rounded-full bg-tertiary"></span><span>SYSTEM UPTIME: 99.998% • ZERO OUTAGE L30D</span></div><span class="font-mono-data-sm text-mono-data-sm text-secondary">NODE: US-EAST-1A (CORE-PRIMARY)</span></div><div class="font-mono-data-sm text-mono-data-sm text-on-surface-variant">© 2024 QuantStream Intelligence Systems LLC. All global rights reserved.</div></div><div class="pt-unit-lg flex flex-col gap-unit-xs text-on-surface-variant font-mono-data-sm text-mono-data-sm"><p class="text-justify leading-relaxed"><strong class="font-semibold text-on-surface">INSTITUTIONAL MARKET DISCLAIMER &amp; REGULATORY ATTESTATION:</strong> QuantStream Financial Intelligence is an enterprise software platform designed strictly for verified quantitative analysts, institutional funds, and professional market participants. Software capabilities do not constitute trading advice, fiduciary instruction, or solicitation to execute buy/sell commitments in any jurisdiction. All simulated execution latency and book estimates are generated via calibrated non-guaranteed deterministic pipelines.</p><p class="text-justify leading-relaxed"><strong class="font-semibold text-on-surface">FINRA / SIPC &amp; RISK PROTOCOLS:</strong> Execution services routed via designated partner broker-dealers are regulated under FINRA and SIPC mandates. Derivatives, foreign exchange transactions, and high-frequency equity algorithms carry sovereign risk of total capital loss. Users are solely responsible for compliance with exchange-mandated throttling protocols and risk threshold configurations.</p></div></div></footer></body></html>

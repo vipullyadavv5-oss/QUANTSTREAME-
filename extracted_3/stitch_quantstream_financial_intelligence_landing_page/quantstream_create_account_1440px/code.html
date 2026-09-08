@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuantStream — Create Account (1440px)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f9fa',
+              100: '#d7f0f4',
+              500: '#0099b8',
+              600: '#007e99',
+              700: '#00657a',
+              900: '#08333e',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #faf8ff;
+      color: #171b26;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#faf8ff] text-[#171b26] antialiased selection:bg-cyan-100 flex items-center justify-center p-6 md:p-10 lg:p-14">
+
+  <!-- Main Container: 1440px target, responsive down to 1280px -->
+  <main class="w-full max-w-[1360px] min-h-[760px] grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+    <!-- LEFT COLUMN: Brand, Headline, Value Prop & Workflow Visual -->
+    <div class="lg:col-span-6 xl:col-span-7 flex flex-col justify-between py-4 pr-0 lg:pr-6 space-y-8">
+      
+      <!-- Top Brand & Pipeline Status -->
+      <div class="flex items-center space-x-4">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-8 h-8 rounded-md bg-[#0099b8] flex items-center justify-center text-white font-bold shadow-sm group-hover:bg-[#007e99] transition-colors">
+            <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+              <polyline points="16 7 22 7 22 13"></polyline>
+            </svg>
+          </div>
+          <span class="text-xl font-bold tracking-tight text-[#0e1726]">QuantStream</span>
+        </a>
+
+        <!-- Subtle Pipeline Tag -->
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#f0f3fa] border border-[#e2e7f0] text-[11px] font-mono font-medium text-[#4b5563]">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+          <span>DATA PIPELINE IN PROGRESS</span>
+        </div>
+      </div>
+
+      <!-- Hero Headline & Core Narrative -->
+      <div class="space-y-4 max-w-xl">
+        <h1 class="text-4xl lg:text-[46px] font-extrabold tracking-tight text-[#0e1726] leading-[1.15]">
+          Start Your <br/>
+          <span class="text-[#0099b8]">QuantStream Journey.</span>
+        </h1>
+        <p class="text-base lg:text-lg text-[#4b5563] font-normal leading-relaxed">
+          Turn market data into clear, actionable insights. Built for high-conviction decision making with zero distraction.
+        </p>
+      </div>
+
+      <!-- Visual Workflow Container: Capture -> Analyze -> Interpret -> Decide -->
+      <div class="bg-white/80 backdrop-blur-sm border border-[#e4e8f1] rounded-2xl p-6 lg:p-7 shadow-[0_4px_24px_rgba(15,23,42,0.03)] space-y-5 max-w-xl">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-mono uppercase tracking-wider font-semibold text-[#0099b8]">QuantStream Engine</span>
+            <span class="text-xs text-slate-300">•</span>
+            <span class="text-[11px] font-mono text-slate-500">PHASE 0 ARCHITECTURE</span>
+          </div>
+          <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-slate-100 text-slate-600 font-medium">Workflow</span>
+        </div>
+
+        <!-- Sequential Flow Diagram -->
+        <div class="relative pt-2 pb-1">
+          <!-- Flow Line -->
+          <div class="hidden sm:block absolute top-[28px] left-6 right-6 h-[2px] bg-[#e2e8f0] -z-0">
+            <div class="h-full bg-gradient-to-r from-[#0099b8] via-[#0099b8]/60 to-slate-200 w-3/4"></div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 relative z-10">
+            <!-- Step 1: Capture -->
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left space-y-2">
+              <div class="w-11 h-11 rounded-xl bg-[#e6f7fa] border border-[#b8e8f0] flex items-center justify-center text-[#0099b8] shadow-sm">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-mono text-[#0099b8] font-semibold">01 CAPTURE</p>
+                <p class="text-xs text-slate-600 mt-0.5">Raw Market Influx</p>
+              </div>
+            </div>
+
+            <!-- Step 2: Analyze -->
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left space-y-2">
+              <div class="w-11 h-11 rounded-xl bg-[#e6f7fa] border border-[#b8e8f0] flex items-center justify-center text-[#0099b8] shadow-sm">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-mono text-[#0099b8] font-semibold">02 ANALYZE</p>
+                <p class="text-xs text-slate-600 mt-0.5">Statistical Models</p>
+              </div>
+            </div>
+
+            <!-- Step 3: Interpret -->
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left space-y-2">
+              <div class="w-11 h-11 rounded-xl bg-white border border-[#cbd5e1] flex items-center justify-center text-slate-700 shadow-sm">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-mono text-slate-700 font-semibold">03 INTERPRET</p>
+                <p class="text-xs text-slate-500 mt-0.5">Signal Distillation</p>
+              </div>
+            </div>
+
+            <!-- Step 4: Decide -->
+            <div class="flex flex-col items-center sm:items-start text-center sm:text-left space-y-2">
+              <div class="w-11 h-11 rounded-xl bg-white border border-[#cbd5e1] flex items-center justify-center text-slate-700 shadow-sm">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-[11px] font-mono text-slate-700 font-semibold">04 DECIDE</p>
+                <p class="text-xs text-slate-500 mt-0.5">Execution Clarity</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Micro status guarantee -->
+        <div class="pt-3 border-t border-[#f1f4f9] flex items-center justify-between text-xs text-slate-500">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span>Zero speculative noise or simulated metrics</span>
+          </div>
+          <span class="font-mono text-[11px] text-slate-400">v4.2 Production Ready</span>
+        </div>
+      </div>
+
+      <!-- Trust Pillars / Phase 0 Guarantees -->
+      <div class="flex flex-wrap items-center gap-6 pt-2 text-xs font-medium text-slate-600">
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#0099b8]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Real-time Market Telemetry</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#0099b8]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Unified Conviction Framework</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-[#0099b8]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Zero Fabricated Data</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN: Sign Up Authentication Card -->
+    <div class="lg:col-span-6 xl:col-span-5 flex justify-center lg:justify-end">
+      <div class="w-full max-w-[480px] bg-white rounded-2xl border border-[#e5e9f2] shadow-[0_12px_40px_-10px_rgba(15,23,42,0.07)] p-8 sm:p-9 space-y-6">
+
+        <!-- Card Header -->
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono uppercase tracking-wider font-semibold text-[#0099b8]">SECURE ONBOARDING</span>
+            <span class="text-[11px] font-mono text-slate-400">PHASE 0</span>
+          </div>
+          <h2 class="text-2xl font-bold tracking-tight text-[#0e1726]">Create your account</h2>
+          <p class="text-sm text-slate-500">Set up your QuantStream workspace.</p>
+        </div>
+
+        <!-- Google Single Sign-On Button -->
+        <button type="button" class="w-full h-11 flex items-center justify-center gap-3 rounded-lg border border-[#e2e8f0] bg-[#fafbfc] hover:bg-[#f3f6fa] hover:border-slate-300 active:bg-slate-100 text-sm font-medium text-[#1e293b] transition-all focus:outline-none focus:ring-2 focus:ring-[#0099b8]/20 shadow-sm">
+          <svg class="w-4 h-4" viewBox="0 0 24 24">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.1-6.72-4.93H1.25v3.15C3.26 21.36 7.33 24 12 24z"/>
+            <path fill="#FBBC05" d="M5.28 14.27c-.25-.72-.38-1.49-.38-2.27s.13-1.55.38-2.27V6.58H1.25C.45 8.18 0 9.99 0 12s.45 3.82 1.25 5.42l4.03-3.15z"/>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.33 0 3.26 2.64 1.25 6.58l4.03 3.15c.95-2.83 3.6-4.98 6.72-4.98z"/>
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <!-- Divider -->
+        <div class="relative flex items-center justify-center">
+          <div class="w-full border-t border-[#e8ecf4]"></div>
+          <span class="absolute bg-white px-3 text-[11px] font-mono tracking-widest text-slate-400 uppercase">OR</span>
+        </div>
+
+        <!-- Form Elements with Full Interactive Validation states -->
+        <form id="signup-form" class="space-y-4" onsubmit="handleSignup(event)">
+
+          <!-- Full Name Field -->
+          <div class="space-y-1.5 text-left">
+            <label for="full-name" class="block text-xs font-semibold text-slate-700 tracking-wide">
+              FULL NAME
+            </label>
+            <div class="relative">
+              <input 
+                type="text" 
+                id="full-name" 
+                placeholder="Enter your name" 
+                required
+                class="w-full h-11 px-3.5 rounded-lg border border-[#d8e0ea] bg-[#fbfcfe] text-sm text-[#0e1726] placeholder:text-slate-400 focus:bg-white focus:border-[#0099b8] focus:ring-2 focus:ring-[#0099b8]/15 outline-none transition-all"
+                oninput="validateForm()"
+              />
+            </div>
+          </div>
+
+          <!-- Email Address Field -->
+          <div class="space-y-1.5 text-left">
+            <label for="email-address" class="block text-xs font-semibold text-slate-700 tracking-wide">
+              EMAIL ADDRESS
+            </label>
+            <div class="relative">
+              <input 
+                type="email" 
+                id="email-address" 
+                placeholder="Enter your email" 
+                required
+                class="w-full h-11 px-3.5 pr-10 rounded-lg border border-[#d8e0ea] bg-[#fbfcfe] text-sm text-[#0e1726] placeholder:text-slate-400 focus:bg-white focus:border-[#0099b8] focus:ring-2 focus:ring-[#0099b8]/15 outline-none transition-all"
+                oninput="validateForm()"
+              />
+              <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm">@</span>
+            </div>
+          </div>
+
+          <!-- Password Field -->
+          <div class="space-y-1.5 text-left">
+            <div class="flex items-center justify-between">
+              <label for="password" class="block text-xs font-semibold text-slate-700 tracking-wide">
+                PASSWORD
+              </label>
+              <span id="pwd-strength" class="text-[11px] font-mono text-slate-400">Min 8 characters</span>
+            </div>
+            <div class="relative">
+              <input 
+                type="password" 
+                id="password" 
+                placeholder="Create a password" 
+                required
+                class="w-full h-11 px-3.5 pr-10 rounded-lg border border-[#d8e0ea] bg-[#fbfcfe] text-sm text-[#0e1726] placeholder:text-slate-400 focus:bg-white focus:border-[#0099b8] focus:ring-2 focus:ring-[#0099b8]/15 outline-none transition-all"
+                oninput="validateForm()"
+              />
+              <button 
+                type="button" 
+                onclick="togglePasswordVisibility('password', this)" 
+                class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-600 focus:outline-none"
+                title="Toggle visibility"
+              >
+                <svg class="w-4 h-4 eye-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Confirm Password Field -->
+          <div class="space-y-1.5 text-left">
+            <div class="flex items-center justify-between">
+              <label for="confirm-password" class="block text-xs font-semibold text-slate-700 tracking-wide">
+                CONFIRM PASSWORD
+              </label>
+              <span id="match-indicator" class="text-[11px] font-mono text-slate-400 hidden">Must match</span>
+            </div>
+            <div class="relative">
+              <input 
+                type="password" 
+                id="confirm-password" 
+                placeholder="Confirm your password" 
+                required
+                class="w-full h-11 px-3.5 pr-10 rounded-lg border border-[#d8e0ea] bg-[#fbfcfe] text-sm text-[#0e1726] placeholder:text-slate-400 focus:bg-white focus:border-[#0099b8] focus:ring-2 focus:ring-[#0099b8]/15 outline-none transition-all"
+                oninput="validateForm()"
+              />
+              <button 
+                type="button" 
+                onclick="togglePasswordVisibility('confirm-password', this)" 
+                class="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-slate-400 hover:text-slate-600 focus:outline-none"
+                title="Toggle visibility"
+              >
+                <svg class="w-4 h-4 eye-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </button>
+            </div>
+            <p id="error-message" class="text-xs text-rose-500 pt-0.5 hidden flex items-center gap-1">
+              <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10" stroke-width="2"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01"/></svg>
+              <span>Passwords do not match</span>
+            </p>
+          </div>
+
+          <!-- Primary Submit Button with Loading State Support -->
+          <button 
+            type="submit" 
+            id="submit-btn" 
+            class="w-full h-11 mt-2 flex items-center justify-center gap-2 rounded-lg bg-[#0099b8] hover:bg-[#007e99] active:bg-[#00657a] text-white text-sm font-semibold tracking-wide transition-all shadow-sm focus:outline-none focus:ring-2 focus:ring-[#0099b8]/30 cursor-pointer"
+          >
+            <span id="btn-text">Create Account →</span>
+            <!-- Spinner (hidden by default) -->
+            <svg id="btn-spinner" class="animate-spin w-4 h-4 text-white hidden" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+          </button>
+
+          <!-- Success / Next step notification (Simulated Phase 0 transition) -->
+          <div id="success-banner" class="hidden p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2">
+            <svg class="w-4 h-4 text-emerald-600 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            <span>Workspace initialized! Redirecting to Dashboard...</span>
+          </div>
+
+        </form>
+
+        <!-- Terms and Privacy -->
+        <p class="text-[12px] text-slate-500 text-center leading-relaxed px-2">
+          By creating an account, you agree to our 
+          <a href="#" class="text-slate-700 underline hover:text-[#0099b8] transition-colors">Terms of Service</a> and 
+          <a href="#" class="text-slate-700 underline hover:text-[#0099b8] transition-colors">Privacy Policy</a>.
+        </p>
+
+        <!-- Sign In Navigation Link -->
+        <div class="pt-4 border-t border-[#f1f4f9] text-center text-xs text-slate-600">
+          Already have an account? 
+          <a href="#" class="font-semibold text-[#0099b8] hover:text-[#007e99] ml-1 transition-colors">Sign in</a>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Interactive UX JavaScript (Form validation, password toggle, loading simulation) -->
+  <script>
+    function togglePasswordVisibility(fieldId, btn) {
+      const field = document.getElementById(fieldId);
+      const isPassword = field.type === 'password';
+      field.type = isPassword ? 'text' : 'password';
+      
+      // Update eye icon state
+      if (isPassword) {
+        btn.innerHTML = `
+          <svg class="w-4 h-4 text-[#0099b8]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
+          </svg>`;
+      } else {
+        btn.innerHTML = `
+          <svg class="w-4 h-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+          </svg>`;
+      }
+    }
+
+    function validateForm() {
+      const fullName = document.getElementById('full-name').value.trim();
+      const email = document.getElementById('email-address').value.trim();
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm-password').value;
+      const errorMsg = document.getElementById('error-message');
+      const submitBtn = document.getElementById('submit-btn');
+      const matchIndicator = document.getElementById('match-indicator');
+      const strengthIndicator = document.getElementById('pwd-strength');
+
+      // Password length check
+      if (password.length > 0) {
+        if (password.length >= 8) {
+          strengthIndicator.textContent = "Good password";
+          strengthIndicator.className = "text-[11px] font-mono text-emerald-600";
+        } else {
+          strengthIndicator.textContent = `${8 - password.length} more chars`;
+          strengthIndicator.className = "text-[11px] font-mono text-amber-600";
+        }
+      } else {
+        strengthIndicator.textContent = "Min 8 characters";
+        strengthIndicator.className = "text-[11px] font-mono text-slate-400";
+      }
+
+      // Check match if confirm field is touched
+      if (confirmPassword.length > 0) {
+        matchIndicator.classList.remove('hidden');
+        if (password === confirmPassword) {
+          errorMsg.classList.add('hidden');
+          matchIndicator.textContent = "Passwords match";
+          matchIndicator.className = "text-[11px] font-mono text-emerald-600";
+        } else {
+          errorMsg.classList.remove('hidden');
+          matchIndicator.textContent = "Mismatch";
+          matchIndicator.className = "text-[11px] font-mono text-rose-500";
+        }
+      } else {
+        errorMsg.classList.add('hidden');
+        matchIndicator.classList.add('hidden');
+      }
+    }
+
+    function handleSignup(event) {
+      event.preventDefault();
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm-password').value;
+      const errorMsg = document.getElementById('error-message');
+      const submitBtn = document.getElementById('submit-btn');
+      const btnText = document.getElementById('btn-text');
+      const btnSpinner = document.getElementById('btn-spinner');
+      const successBanner = document.getElementById('success-banner');
+
+      if (password !== confirmPassword) {
+        errorMsg.classList.remove('hidden');
+        return;
+      }
+
+      // Simulated loading state
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-80', 'cursor-not-allowed');
+      btnText.textContent = "Setting up workspace...";
+      btnSpinner.classList.remove('hidden');
+
+      setTimeout(() => {
+        btnSpinner.classList.add('hidden');
+        btnText.textContent = "Account Created";
+        submitBtn.classList.remove('bg-[#0099b8]', 'hover:bg-[#007e99]');
+        submitBtn.classList.add('bg-emerald-600');
+        successBanner.classList.remove('hidden');
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>

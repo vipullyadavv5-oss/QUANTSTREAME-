@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>QuantStream - Alerts</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#faf8ff",
+            "surface-dim": "#d5d9ee",
+            "surface-bright": "#faf8ff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-low": "#f2f3ff",
+            "surface-container": "#eaedff",
+            "surface-container-high": "#e3e7fd",
+            "surface-container-highest": "#dee1f7",
+            "on-surface": "#161b2a",
+            "on-surface-variant": "#4a5568",
+            "outline": "#718096",
+            "outline-variant": "#e2e8f0",
+            "primary": "#0099b8",
+            "primary-container": "#0099b8",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#ffffff",
+            "secondary": "#585e6f",
+            "secondary-container": "#e8ecf8",
+            "tertiary": "#00855b",
+            "tertiary-container": "#e6f8f1",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.375rem",
+            "xl": "0.5rem",
+            "2xl": "0.75rem",
+            "full": "9999px"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            mono: ["JetBrains Mono", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      background-color: #f7f8fc;
+      color: #161b2a;
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-[#f7f8fc] text-[#161b2a] min-h-screen flex flex-col antialiased">
+<!-- Global Application Wrapper (1440px layout) -->
+<div class="flex flex-1 min-h-screen w-full max-w-[1440px] mx-auto bg-[#f7f8fc]">
+<!-- LEFT PERSISTENT SIDEBAR -->
+<aside class="w-60 shrink-0 bg-white border-r border-[#e2e8f0] flex flex-col justify-between py-5 px-4 hidden md:flex">
+<div class="flex flex-col gap-6">
+<!-- Logo & Branding -->
+<a class="flex items-center gap-2.5 px-2 py-1" href="#">
+<img alt="QuantStream Logo" class="h-7 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1U4MN_k1dGYfdg0S0hOm0LZ-7ZO_hc6xy-uGIN7gv56T9ZltXGdUqC_M3x_x1EAClbcHiPi2u-LLs4LaTZGoy7NwU9ayPDD-ZkMkCdcE2ZFtNa894LTDWWSOpB6XPHOc2BfKYfSjv1o_wW2E7rdT6og-iq4UBYKkqGXKgQRX6vq7eR8UEbdVAanE8FGx71Ea_NBHDlInjYsvaunOIX7sasyAlPW3j6u-xz-irsDdjKkefcT07upWY-dDuI"/>
+<span class="font-bold text-lg tracking-tight text-[#161b2a]">QuantStream</span>
+</a>
+<!-- Main Navigation Links -->
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">query_stats</span>
+<span>Markets</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">analytics</span>
+<span>Analysis</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">bookmark</span>
+<span>Watchlist</span>
+</a>
+<!-- Alerts Active State -->
+<a class="flex items-center justify-between px-3 py-2.5 rounded-lg bg-[#0099b8]/10 text-[#0099b8] font-semibold text-sm transition-colors" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[20px] text-[#0099b8]" style="font-variation-settings: 'FILL' 1;">notifications_active</span>
+<span>Alerts</span>
+</div>
+<span class="w-1.5 h-1.5 rounded-full bg-[#0099b8]"></span>
+</a>
+</nav>
+</div>
+<!-- Bottom System Links -->
+<div class="flex flex-col gap-1 pt-4 border-t border-[#e2e8f0]">
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">tune</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#4a5568] hover:bg-[#f2f3ff] hover:text-[#161b2a] transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px] text-[#718096]">person_outline</span>
+<span>Profile</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#ba1a1a] hover:bg-[#ffdad6]/30 transition-colors font-medium text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- MAIN WORKSPACE -->
+<div class="flex-1 flex flex-col min-w-0 bg-[#f7f8fc]">
+<!-- TOP HEADER BAR -->
+<header class="h-16 px-6 sm:px-8 bg-white border-b border-[#e2e8f0] flex items-center justify-between gap-4 sticky top-0 z-40">
+<div class="flex items-center gap-3 min-w-0">
+<div class="flex flex-col">
+<div class="flex items-center gap-2.5">
+<h1 class="text-xl font-bold text-[#161b2a] tracking-tight">Alerts</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#4a5568] text-xs font-mono font-medium border border-[#e2e8f0]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#0099b8] animate-pulse"></span>
+                DATA PIPELINE IN PROGRESS
+              </span>
+</div>
+<p class="text-xs text-[#718096] hidden sm:block">Stay informed when important market signals appear.</p>
+</div>
+</div>
+<!-- Search & Action Controls -->
+<div class="flex items-center gap-3 shrink-0">
+<div class="relative hidden sm:block">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#718096]">
+<span class="material-symbols-outlined text-[18px]">search</span>
+</span>
+<input class="h-9 pl-9 pr-3.5 bg-[#f7f8fc] border border-[#e2e8f0] text-[#161b2a] text-sm rounded-lg focus:outline-none focus:border-[#0099b8] focus:bg-white placeholder:text-[#718096] w-48 lg:w-60 transition-colors" placeholder="Quick search..." type="text"/>
+</div>
+<button aria-label="Notifications" class="w-9 h-9 flex items-center justify-center rounded-lg border border-[#e2e8f0] bg-white text-[#4a5568] hover:text-[#161b2a] hover:bg-[#f7f8fc] transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</button>
+<button class="h-9 px-4 flex items-center gap-1.5 bg-[#0099b8] text-white text-sm font-semibold rounded-lg hover:bg-[#0087a3] active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Create Alert</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-[#e2e8f0] flex items-center justify-center text-[#4a5568] font-semibold text-xs shrink-0 ml-1">
+<span class="material-symbols-outlined text-[18px]">person</span>
+</div>
+</div>
+</header>
+<!-- PAGE CONTENT BODY -->
+<main class="flex-1 p-6 sm:p-8 flex flex-col gap-6 max-w-[1300px] w-full mx-auto">
+<!-- ALERT SUMMARY METRICS (3 WHITE CARDS) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Metric 1 -->
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold uppercase tracking-wider text-[#718096]">ACTIVE ALERTS</span>
+<span class="material-symbols-outlined text-[20px] text-[#0099b8]">notifications_active</span>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-3xl font-bold text-[#161b2a] font-mono">—</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#f2f3ff] text-[#718096]">Awaiting Data</span>
+</div>
+<span class="text-xs text-[#718096]">Quantitative pipeline synchronizing</span>
+</div>
+<!-- Metric 2 -->
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold uppercase tracking-wider text-[#718096]">TRIGGERED TODAY</span>
+<span class="material-symbols-outlined text-[20px] text-[#0099b8]">bolt</span>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-3xl font-bold text-[#161b2a] font-mono">—</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#f2f3ff] text-[#718096]">No active triggers</span>
+</div>
+<span class="text-xs text-[#718096]">No event anomalies detected</span>
+</div>
+<!-- Metric 3 -->
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold uppercase tracking-wider text-[#718096]">WATCHLIST ALERTS</span>
+<span class="material-symbols-outlined text-[20px] text-[#0099b8]">visibility</span>
+</div>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="text-3xl font-bold text-[#161b2a] font-mono">—</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#f2f3ff] text-[#718096]">Standby</span>
+</div>
+<span class="text-xs text-[#718096]">Awaiting symbol market streaming</span>
+</div>
+</section>
+<!-- ALERT TYPES (4 CLEAN WHITE CARDS) -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-semibold uppercase tracking-wider text-[#718096]">Alert Types</h2>
+<span class="text-xs text-[#718096]">4 Core Signal Triggers</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Price Card -->
+<div class="p-4 rounded-xl bg-white border border-[#e2e8f0] shadow-sm hover:border-[#0099b8]/50 transition-all flex items-center gap-3.5 cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-[#e8f6f9] flex items-center justify-center text-[#0099b8] shrink-0">
+<span class="material-symbols-outlined text-[22px]">trending_up</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="text-xs font-semibold uppercase text-[#718096]">PRICE</span>
+<span class="text-sm font-bold text-[#161b2a] truncate">Price Movement</span>
+<span class="text-xs text-[#718096] truncate">Threshold &amp; cross triggers</span>
+</div>
+</div>
+<!-- Conviction Card -->
+<div class="p-4 rounded-xl bg-white border border-[#e2e8f0] shadow-sm hover:border-[#0099b8]/50 transition-all flex items-center gap-3.5 cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-[#e8f6f9] flex items-center justify-center text-[#0099b8] shrink-0">
+<span class="material-symbols-outlined text-[22px]">speed</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="text-xs font-semibold uppercase text-[#718096]">CONVICTION</span>
+<span class="text-sm font-bold text-[#161b2a] truncate">Score Change</span>
+<span class="text-xs text-[#718096] truncate">Model score adjustments</span>
+</div>
+</div>
+<!-- Technical Card -->
+<div class="p-4 rounded-xl bg-white border border-[#e2e8f0] shadow-sm hover:border-[#0099b8]/50 transition-all flex items-center gap-3.5 cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-[#e8f6f9] flex items-center justify-center text-[#0099b8] shrink-0">
+<span class="material-symbols-outlined text-[22px]">show_chart</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="text-xs font-semibold uppercase text-[#718096]">TECHNICAL</span>
+<span class="text-sm font-bold text-[#161b2a] truncate">Indicator Signal</span>
+<span class="text-xs text-[#718096] truncate">RSI, MACD &amp; EMA signals</span>
+</div>
+</div>
+<!-- Volume Card -->
+<div class="p-4 rounded-xl bg-white border border-[#e2e8f0] shadow-sm hover:border-[#0099b8]/50 transition-all flex items-center gap-3.5 cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-[#e8f6f9] flex items-center justify-center text-[#0099b8] shrink-0">
+<span class="material-symbols-outlined text-[22px]">equalizer</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="text-xs font-semibold uppercase text-[#718096]">VOLUME</span>
+<span class="text-sm font-bold text-[#161b2a] truncate">Unusual Volume</span>
+<span class="text-xs text-[#718096] truncate">Volume surges &amp; spikes</span>
+</div>
+</div>
+</div>
+</section>
+<!-- MAIN SPLIT GRID (8 cols Left / 4 cols Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- LEFT COLUMN: MY ALERTS TABLE (8 Columns) -->
+<section class="lg:col-span-8 flex flex-col gap-4">
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col">
+<!-- Table Header Toolbar -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#e2e8f0]">
+<div class="flex items-center gap-4">
+<h2 class="text-base font-bold text-[#161b2a]">My Alerts</h2>
+<!-- Tabs -->
+<div class="inline-flex items-center bg-[#f2f3ff] p-1 rounded-lg">
+<button class="px-3 py-1 rounded bg-white text-xs font-semibold text-[#161b2a] shadow-xs" type="button">Active</button>
+<button class="px-3 py-1 rounded text-xs font-medium text-[#718096] hover:text-[#161b2a] transition-colors" type="button">History</button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="relative w-full sm:w-44">
+<span class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-[#718096]">
+<span class="material-symbols-outlined text-[16px]">search</span>
+</span>
+<input class="w-full h-8 pl-8 pr-2.5 bg-[#f7f8fc] border border-[#e2e8f0] text-[#161b2a] text-xs rounded-lg focus:outline-none focus:border-[#0099b8] placeholder:text-[#718096]" placeholder="Filter alerts..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Alerts Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left text-xs border-collapse">
+<thead>
+<tr class="border-b border-[#e2e8f0] text-[#718096] font-semibold uppercase tracking-wider h-10">
+<th class="py-2.5 pr-4">ASSET</th>
+<th class="py-2.5 px-4">ALERT TYPE</th>
+<th class="py-2.5 px-4">CONDITION</th>
+<th class="py-2.5 px-4">STATUS</th>
+<th class="py-2.5 pl-4 text-right">ACTION</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#f2f3ff] text-[#161b2a]">
+<!-- Row 1 -->
+<tr class="hover:bg-[#f7f8fc] transition-colors h-12">
+<td class="py-2.5 pr-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#0099b8]/10 text-[#0099b8] font-bold flex items-center justify-center text-xs font-mono">N</div>
+<span class="font-semibold text-xs text-[#161b2a]">NIFTY 50</span>
+</div>
+</td>
+<td class="py-2.5 px-4 text-[#4a5568]">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#0099b8]">trending_up</span>
+                          Price Movement
+                        </span>
+</td>
+<td class="py-2.5 px-4 font-mono text-[#718096]">
+                        Crosses <span class="font-semibold text-[#161b2a]">—</span>
+</td>
+<td class="py-2.5 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#718096] font-medium text-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#718096]"></span>
+                          Awaiting Data
+                        </span>
+</td>
+<td class="py-2.5 pl-4 text-right">
+<button aria-label="Alert actions" class="w-7 h-7 inline-flex items-center justify-center rounded-lg text-[#718096] hover:text-[#161b2a] hover:bg-[#e2e8f0]/50" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-[#f7f8fc] transition-colors h-12">
+<td class="py-2.5 pr-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#0099b8]/10 text-[#0099b8] font-bold flex items-center justify-center text-xs font-mono">R</div>
+<span class="font-semibold text-xs text-[#161b2a]">RELIANCE</span>
+</div>
+</td>
+<td class="py-2.5 px-4 text-[#4a5568]">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#0099b8]">speed</span>
+                          Conviction Score
+                        </span>
+</td>
+<td class="py-2.5 px-4 font-mono text-[#718096]">
+                        Changes by <span class="font-semibold text-[#161b2a]">— pts</span>
+</td>
+<td class="py-2.5 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#718096] font-medium text-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#718096]"></span>
+                          Awaiting Data
+                        </span>
+</td>
+<td class="py-2.5 pl-4 text-right">
+<button aria-label="Alert actions" class="w-7 h-7 inline-flex items-center justify-center rounded-lg text-[#718096] hover:text-[#161b2a] hover:bg-[#e2e8f0]/50" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-[#f7f8fc] transition-colors h-12">
+<td class="py-2.5 pr-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#0099b8]/10 text-[#0099b8] font-bold flex items-center justify-center text-xs font-mono">T</div>
+<span class="font-semibold text-xs text-[#161b2a]">TCS</span>
+</div>
+</td>
+<td class="py-2.5 px-4 text-[#4a5568]">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#0099b8]">show_chart</span>
+                          Technical Signal
+                        </span>
+</td>
+<td class="py-2.5 px-4 font-mono text-[#718096]">
+                        RSI crosses <span class="font-semibold text-[#161b2a]">—</span>
+</td>
+<td class="py-2.5 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#718096] font-medium text-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#718096]"></span>
+                          Awaiting Data
+                        </span>
+</td>
+<td class="py-2.5 pl-4 text-right">
+<button aria-label="Alert actions" class="w-7 h-7 inline-flex items-center justify-center rounded-lg text-[#718096] hover:text-[#161b2a] hover:bg-[#e2e8f0]/50" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-[#f7f8fc] transition-colors h-12">
+<td class="py-2.5 pr-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#0099b8]/10 text-[#0099b8] font-bold flex items-center justify-center text-xs font-mono">I</div>
+<span class="font-semibold text-xs text-[#161b2a]">INFY</span>
+</div>
+</td>
+<td class="py-2.5 px-4 text-[#4a5568]">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#0099b8]">equalizer</span>
+                          Unusual Volume
+                        </span>
+</td>
+<td class="py-2.5 px-4 font-mono text-[#718096]">
+                        Volume &gt; <span class="font-semibold text-[#161b2a]">— × avg</span>
+</td>
+<td class="py-2.5 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#718096] font-medium text-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#718096]"></span>
+                          Awaiting Data
+                        </span>
+</td>
+<td class="py-2.5 pl-4 text-right">
+<button aria-label="Alert actions" class="w-7 h-7 inline-flex items-center justify-center rounded-lg text-[#718096] hover:text-[#161b2a] hover:bg-[#e2e8f0]/50" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="hover:bg-[#f7f8fc] transition-colors h-12">
+<td class="py-2.5 pr-4">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded bg-[#0099b8]/10 text-[#0099b8] font-bold flex items-center justify-center text-xs font-mono">B</div>
+<span class="font-semibold text-xs text-[#161b2a]">BANK NIFTY</span>
+</div>
+</td>
+<td class="py-2.5 px-4 text-[#4a5568]">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-[#0099b8]">trending_up</span>
+                          Price Movement
+                        </span>
+</td>
+<td class="py-2.5 px-4 font-mono text-[#718096]">
+                        Drops below <span class="font-semibold text-[#161b2a]">—</span>
+</td>
+<td class="py-2.5 px-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#f2f3ff] text-[#718096] font-medium text-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-[#718096]"></span>
+                          Awaiting Data
+                        </span>
+</td>
+<td class="py-2.5 pl-4 text-right">
+<button aria-label="Alert actions" class="w-7 h-7 inline-flex items-center justify-center rounded-lg text-[#718096] hover:text-[#161b2a] hover:bg-[#e2e8f0]/50" type="button">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Subtle Empty State Card -->
+<div class="mt-6 p-4 rounded-xl bg-[#f7f8fc] border border-[#e2e8f0] flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-white border border-[#e2e8f0] flex items-center justify-center text-[#0099b8] shrink-0 shadow-xs">
+<span class="material-symbols-outlined text-[20px]">notification_add</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-[#161b2a]">Your alerts will appear here.</span>
+<span class="text-xs text-[#718096]">Create an alert to stay updated when important market signals change.</span>
+</div>
+</div>
+<button class="px-3.5 py-1.5 rounded-lg bg-white border border-[#e2e8f0] text-[#0099b8] font-semibold text-xs hover:bg-[#f2f3ff] transition-colors whitespace-nowrap shadow-xs" type="button">
+                  + Create Alert
+                </button>
+</div>
+</div>
+</section>
+<!-- RIGHT COLUMN: RULE BUILDER & PREFERENCES (4 Columns) -->
+<section class="lg:col-span-4 flex flex-col gap-6">
+<!-- Create Alert Card -->
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between pb-3 border-b border-[#e2e8f0]">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#0099b8]"></span>
+<h3 class="text-sm font-bold text-[#161b2a]">Create Alert</h3>
+</div>
+<span class="text-xs text-[#718096]">Configure Signal</span>
+</div>
+<!-- Asset Select -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold text-[#4a5568]">Asset</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 bg-white border border-[#e2e8f0] text-[#161b2a] text-xs rounded-lg focus:outline-none focus:border-[#0099b8] appearance-none">
+<option selected="">Select stock or index (e.g., NIFTY 50, RELIANCE)</option>
+<option>NIFTY 50</option>
+<option>BANK NIFTY</option>
+<option>RELIANCE</option>
+<option>TCS</option>
+<option>INFY</option>
+</select>
+<span class="absolute inset-y-0 right-0 pr-2.5 flex items-center pointer-events-none text-[#718096]">
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</span>
+</div>
+</div>
+<!-- Alert Type Segmented Selector -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold text-[#4a5568]">Alert Type</label>
+<div class="grid grid-cols-4 gap-1 bg-[#f2f3ff] p-1 rounded-lg">
+<button class="py-1 text-center text-xs font-semibold rounded bg-white text-[#0099b8] shadow-xs" type="button">Price</button>
+<button class="py-1 text-center text-xs font-medium rounded text-[#718096] hover:text-[#161b2a]" type="button">Conviction</button>
+<button class="py-1 text-center text-xs font-medium rounded text-[#718096] hover:text-[#161b2a]" type="button">Technical</button>
+<button class="py-1 text-center text-xs font-medium rounded text-[#718096] hover:text-[#161b2a]" type="button">Volume</button>
+</div>
+</div>
+<!-- Condition Select -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold text-[#4a5568]">Condition</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 bg-white border border-[#e2e8f0] text-[#161b2a] text-xs rounded-lg focus:outline-none focus:border-[#0099b8] appearance-none">
+<option selected="">Select condition (e.g. Crosses above...)</option>
+<option>Crosses above</option>
+<option>Drops below</option>
+<option>Changes by percentage &gt;=</option>
+<option>Breaks 20-day high</option>
+</select>
+<span class="absolute inset-y-0 right-0 pr-2.5 flex items-center pointer-events-none text-[#718096]">
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</span>
+</div>
+</div>
+<!-- Target Value Input -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold text-[#4a5568]">Target Value</label>
+<input class="w-full h-9 px-3 bg-white border border-[#e2e8f0] text-[#161b2a] text-xs rounded-lg focus:outline-none focus:border-[#0099b8] placeholder:text-[#718096]" placeholder="Enter threshold value (e.g. —)" type="text"/>
+</div>
+<!-- Form Action Buttons -->
+<div class="flex items-center justify-end gap-2 pt-2">
+<button class="px-3.5 py-1.5 rounded-lg border border-[#e2e8f0] bg-white text-[#4a5568] text-xs font-semibold hover:bg-[#f7f8fc] transition-colors" type="button">
+                  Cancel
+                </button>
+<button class="px-4 py-1.5 rounded-lg bg-[#0099b8] text-white text-xs font-semibold hover:bg-[#0087a3] active:scale-95 shadow-sm transition-all" type="button">
+                  Create Alert
+                </button>
+</div>
+</div>
+<!-- Alert Preferences Card -->
+<div class="p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between pb-3 border-b border-[#e2e8f0]">
+<h3 class="text-sm font-bold text-[#161b2a]">Alert Preferences</h3>
+<span class="material-symbols-outlined text-[18px] text-[#718096]">tune</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Toggle 1 -->
+<div class="flex items-center justify-between py-1">
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-[#161b2a]">Market movements</span>
+<span class="text-[11px] text-[#718096]">Broad index volatility &gt; 1%</span>
+</div>
+<button aria-pressed="true" class="w-9 h-5 flex items-center rounded-full p-0.5 bg-[#0099b8] transition-colors" type="button">
+<div class="w-4 h-4 rounded-full bg-white shadow-xs transform translate-x-4 transition-transform"></div>
+</button>
+</div>
+<!-- Toggle 2 -->
+<div class="flex items-center justify-between py-1">
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-[#161b2a]">Conviction changes</span>
+<span class="text-[11px] text-[#718096]">Model rating reclassifications</span>
+</div>
+<button aria-pressed="true" class="w-9 h-5 flex items-center rounded-full p-0.5 bg-[#0099b8] transition-colors" type="button">
+<div class="w-4 h-4 rounded-full bg-white shadow-xs transform translate-x-4 transition-transform"></div>
+</button>
+</div>
+<!-- Toggle 3 -->
+<div class="flex items-center justify-between py-1">
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-[#161b2a]">Technical signals</span>
+<span class="text-[11px] text-[#718096]">Overbought/oversold bands</span>
+</div>
+<button aria-pressed="true" class="w-9 h-5 flex items-center rounded-full p-0.5 bg-[#0099b8] transition-colors" type="button">
+<div class="w-4 h-4 rounded-full bg-white shadow-xs transform translate-x-4 transition-transform"></div>
+</button>
+</div>
+<!-- Toggle 4 -->
+<div class="flex items-center justify-between py-1">
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-[#161b2a]">Volume spikes</span>
+<span class="text-[11px] text-[#718096]">Unusual order flow surges</span>
+</div>
+<button aria-pressed="false" class="w-9 h-5 flex items-center rounded-full p-0.5 bg-[#e2e8f0] transition-colors" type="button">
+<div class="w-4 h-4 rounded-full bg-white shadow-xs transform translate-x-0 transition-transform"></div>
+</button>
+</div>
+</div>
+<div class="pt-2 border-t border-[#f2f3ff]">
+<span class="text-[11px] text-[#718096] flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-[#718096]">info</span>
+                  Notifications are delivered in-app.
+                </span>
+</div>
+</div>
+</section>
+</div>
+<!-- BOTTOM INFORMATIONAL BANNER (MATCHING MARKETS & WATCHLIST) -->
+<section class="mt-auto p-5 rounded-xl bg-white border border-[#e2e8f0] shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-10 h-10 rounded-xl bg-[#e8f6f9] flex items-center justify-center text-[#0099b8] shrink-0">
+<span class="material-symbols-outlined text-[22px]">notifications_active</span>
+</div>
+<div class="flex flex-col">
+<h4 class="text-sm font-bold text-[#161b2a]">Smart alerts are coming soon.</h4>
+<p class="text-xs text-[#718096]">Connect live market data to receive real-time market notifications.</p>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<a class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#f7f8fc] border border-[#e2e8f0] text-[#0099b8] text-xs font-semibold hover:bg-[#e8f6f9] transition-all shadow-xs" href="#">
+<span>View Dashboard</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+</main>
+<!-- LIGHT FOOTER -->
+<footer class="px-6 sm:px-8 py-5 border-t border-[#e2e8f0] bg-white text-xs text-[#718096]">
+<div class="max-w-[1300px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<img alt="QuantStream Logo" class="h-4 w-auto object-contain opacity-70" src="https://lh3.googleusercontent.com/aida/AEtjO1U4MN_k1dGYfdg0S0hOm0LZ-7ZO_hc6xy-uGIN7gv56T9ZltXGdUqC_M3x_x1EAClbcHiPi2u-LLs4LaTZGoy7NwU9ayPDD-ZkMkCdcE2ZFtNa894LTDWWSOpB6XPHOc2BfKYfSjv1o_wW2E7rdT6og-iq4UBYKkqGXKgQRX6vq7eR8UEbdVAanE8FGx71Ea_NBHDlInjYsvaunOIX7sasyAlPW3j6u-xz-irsDdjKkefcT07upWY-dDuI"/>
+<span class="font-semibold text-[#161b2a]">QuantStream</span>
+<span class="text-[#cbd5e1]">•</span>
+<span>Real-time market intelligence, from data to decision.</span>
+</div>
+<div class="flex items-center gap-4">
+<a class="hover:text-[#0099b8] transition-colors" href="#">Privacy</a>
+<a class="hover:text-[#0099b8] transition-colors" href="#">Terms</a>
+<a class="hover:text-[#0099b8] transition-colors" href="#">Support</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
