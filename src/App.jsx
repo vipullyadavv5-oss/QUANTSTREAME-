@@ -1,3 +1,16 @@
+// ============================================================
+// ROOT APPLICATION ROUTER & STATE CONTAINER
+// Programming Concept: React State Management, Hooks (useState, useEffect), Client-Side Routing, 
+//                      Event Handling, Conditional Rendering (Switch Dispatcher), Component Modularity
+//
+// WHAT THIS FILE DOES:
+// - Serves as the central client-side routing manager for the QuantStream terminal.
+// - Manages the `currentPath` state variable across all 11 application screens.
+// - Synchronizes active routes with browser URL hash (`#/...`) for persistent navigation.
+// - Dynamically dispatches and renders page components based on active path state.
+// ============================================================
+
+// Modular Programming: Ingesting React core hooks and page component views
 import React, { useState, useEffect } from 'react';
 import LandingPage from './pages/Landing/LandingPage';
 import LoginPage from './pages/Login/LoginPage';
@@ -12,41 +25,34 @@ import SettingsPage from './pages/Settings/SettingsPage';
 import ProfilePage from './pages/Profile/ProfilePage';
 
 /**
- * Root Application Router & State Container Component
- * 
- * PURPOSE FOR FACULTY / INSTRUCTORS:
- * - Serves as the central client-side routing manager for the QuantStream terminal.
- * - Seamlessly connects and renders all 11 required Stitch UI screens:
- *   1. Landing Page ('landing' or '/')
- *   2. Login ('login')
- *   3. Sign Up ('signup')
- *   4. Forgot Password ('forgot-password')
- *   5. Dashboard ('dashboard')
- *   6. Markets Directory ('markets')
- *   7. Technical Analysis ('analysis')
- *   8. Watchlist Tracker ('watchlist')
- *   9. Smart Alerts ('alerts')
- *   10. Settings ('settings')
- *   11. Profile ('profile')
+ * Reusable React Functional Component: App
+ * Concept: Component-Based Architecture & State Encapsulation
  */
 export default function App() {
+  // State Management: Stores and updates the active application route string using React's useState hook.
+  // Lazy State Initialization: Passes a callback function to useState to parse window location hash once on initial load.
   const [currentPath, setCurrentPath] = useState(() => {
-    // Check window location hash on initial load
+    // DOM Interaction & String Parsing: Reads URL hash and removes standard '#/' prefix
     const hash = window.location.hash.replace('#/', '');
-    return hash || 'landing';
+    return hash || 'landing'; // Short-circuit evaluation: defaults to 'landing' if hash is empty
   });
 
-  // Keep hash synchronized with active route
+  // Hooks & Side Effects (useEffect): 
+  // Synchronizes internal React state (`currentPath`) with external DOM browser window history (`window.location.hash`).
+  // Dependency Array `[currentPath]`: Re-executes the effect callback whenever `currentPath` state changes.
   useEffect(() => {
     window.location.hash = `#/${currentPath}`;
   }, [currentPath]);
 
+  // Event Handling Callback Function:
+  // Updates route state and resets viewport scroll position to top using smooth scrolling DOM API.
   const handleNavigate = (path) => {
     setCurrentPath(path);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Route Dispatcher Table
+  // Route Dispatcher Function (Conditional Logic):
+  // Concept: Control Flow Scoping & Dynamic View Rendering via switch statement
   const renderCurrentPage = () => {
     switch (currentPath) {
       case 'landing':
@@ -72,13 +78,16 @@ export default function App() {
       case 'profile':
         return <ProfilePage currentPath="profile" onNavigate={handleNavigate} />;
       default:
+        // Fallback Route: Renders LandingPage if path does not match known cases
         return <LandingPage onNavigate={handleNavigate} />;
     }
   };
 
+  // JSX Layout Rendering: Wraps active page component inside root container
   return (
     <div className="min-h-screen bg-background text-on-surface font-sans antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
       {renderCurrentPage()}
     </div>
   );
 }
+

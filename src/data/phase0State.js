@@ -1,16 +1,17 @@
-/**
- * QuantStream Phase 0 Centralized State & Data Contract
- * 
- * PURPOSE FOR FACULTY / INSTRUCTORS:
- * - This module isolates all market data models and initial application state for Phase 0.
- * - Real-time market pipelines (NSE/BSE WebSockets, Conviction ML algorithms, Live Stock APIs) 
- *   are NOT connected yet.
- * - Therefore, all market values, conviction scores, and pricing metrics explicitly evaluate 
- *   to `null` or standby constants.
- * - This prevents hardcoding fake prices or deceptive market values.
- */
+// ============================================================
+// CENTRALIZED STATE & DATA CONTRACT MODEL
+// Programming Concept: Data Abstraction, Modularity, Data Structures (Objects & Arrays), 
+//                      Primitive Null Types, Schema Contracts, ES6 Named Exports
+//
+// WHAT THIS FILE DOES:
+// - Isolates initial application data models and state contracts in a single module.
+// - Enforces Phase 0 data discipline: explicitly initializes quantitative metrics to `null` 
+//   to prevent hardcoding fake prices prior to WebSocket API pipeline connection.
+// - Exports constant data structures used across multiple pages and components.
+// ============================================================
 
-// Global Phase 0 Pipeline Configuration
+// Object Data Structure & Named Export:
+// Concept: Constants & Config Object (Encapsulates key-value pairs for global pipeline settings)
 export const PHASE_0_CONFIG = {
   pipelineName: "QuantStream Market Engine",
   version: "Phase 0 (Standby)",
@@ -20,7 +21,9 @@ export const PHASE_0_CONFIG = {
   defaultConvictionText: "Awaiting Data",
 };
 
-// Market Overview Indices Placeholder State
+// Array of Objects Data Structure:
+// Concept: Data Schema Contract for major market indices (NIFTY 50, SENSEX, BANK NIFTY, NIFTY FIN SERVICE).
+// Primitive `null` Values: Used intentionally to indicate unpopulated/standby state for price and change metrics.
 export const INITIAL_INDICES = [
   { id: "nifty50", name: "NIFTY 50", symbol: "NIFTY 50", price: null, change: null, changePercent: null },
   { id: "sensex", name: "SENSEX", symbol: "SENSEX", price: null, change: null, changePercent: null },
@@ -28,7 +31,8 @@ export const INITIAL_INDICES = [
   { id: "niftyfin", name: "NIFTY FIN SERVICE", symbol: "NIFTY FIN SERVICE", price: null, change: null, changePercent: null }
 ];
 
-// Market Directory Stocks Placeholder State (Phase 0 Standby Directory)
+// Array of Objects Data Structure (Market Directory):
+// Concept: List structure storing stock record objects with sector, symbol, volume, and conviction properties.
 export const INITIAL_MARKET_DIRECTORY = [
   { symbol: "RELIANCE", name: "Reliance Industries Ltd", sector: "Energy & Petrochemicals", price: null, change: null, volume: null, convictionScore: null, signal: "Awaiting Stream" },
   { symbol: "TCS", name: "Tata Consultancy Services", sector: "Information Technology", price: null, change: null, volume: null, convictionScore: null, signal: "Awaiting Stream" },
@@ -40,35 +44,39 @@ export const INITIAL_MARKET_DIRECTORY = [
   { symbol: "SBIN", name: "State Bank of India", sector: "Banking & Public Sector", price: null, change: null, volume: null, convictionScore: null, signal: "Awaiting Stream" }
 ];
 
-// Technical Analysis & Signal Breakdown Standby State
+// Nested Object State (Technical Analysis Model):
+// Concept: State schema representing active technical indicators, asset focus, and empty signal feeds.
 export const INITIAL_ANALYSIS_STATE = {
   selectedAsset: "NIFTY 50",
   timeframe: "1D",
-  convictionScore: null, // Expects 0 - 100 once ML model is attached
+  convictionScore: null, // Expects numeric value 0 - 100 once ML quantitative scoring model activates
   trendAlignment: null,
   momentumWave: null,
   volumeLiquidity: null,
-  signalsList: [] // Empty in Phase 0 until algorithmic signals stream in
+  signalsList: [] // Empty Array Data Structure: Awaits incoming algorithmic signal streams
 };
 
-// Watchlist Standby State
+// Object Data Structure (Watchlist Overview Model):
+// Concept: Structured state object tracking portfolio summary metrics.
 export const INITIAL_WATCHLIST_STATE = {
   activeCategory: "Primary Watchlist",
   totalSymbols: 0,
   avgConviction: null,
   bullishCount: 0,
   alertsActive: 0,
-  symbols: [] // Empty watchlist state
+  symbols: [] // Empty array state for watchlist symbols
 };
 
-// Smart Market Alerts Standby State
+// Object Data Structure (Smart Alerts Model):
+// Concept: State object storing trigger rules and notification counters.
 export const INITIAL_ALERTS_STATE = {
   rules: [],
   triggeredToday: 0,
   pendingPipelineCount: 0
 };
 
-// User Profile Phase 0 Initial State
+// Object Data Structure (User Profile Model):
+// Concept: User Identity Contract storing analyst credentials, access tier, and subscription metadata.
 export const INITIAL_USER_PROFILE = {
   fullName: "Phase 0 Developer / Institutional Analyst",
   email: "analyst@quantstream.io",
@@ -77,3 +85,4 @@ export const INITIAL_USER_PROFILE = {
   dataPipelineConnection: "Standby / Initializing",
   joinedDate: "September 2026"
 };
+
